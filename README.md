@@ -1,26 +1,26 @@
 # Gov Tenders India — IT, PMU, AI & E-Governance
 
-327 government tenders scraped 30 Nov 2026 from eProcure (eprocure.gov.in) and GeM (gem.gov.in), across 10 categories:
-- IT & IT Infrastructure (64)
+347 government tenders scraped 30 Nov 2026 from eProcure (eprocure.gov.in) and GeM (gem.gov.in), across 10 categories:
+- IT & IT Infrastructure (68)
 - Security & Governance (10)
 - Auditing (11)
 - Project Management Unit (PMU) (10)
 - Program Management Unit (7)
-- Program Management Consulting (9)
+- Program Management Consulting (10)
 - AI Literacy (4)
-- AI Enabling (12)
-- E-Governance (11)
+- AI Enabling (13)
+- E-Governance (13)
 - Website Building (15)
 - Data, Analytics & BI (9)
 - Cloud Services (14)
-- Digitization & Document Mgmt (9)
-- IT Manpower & Staffing (19)
+- Digitization & Document Mgmt (10)
+- IT Manpower & Staffing (21)
 - Training & Capacity Building (15)
 - Smart City & Digital Transformation (14)
 - Cybersecurity - VAPT & SOC (25)
-- Health IT & Education IT (16)
-- GIS & Geospatial (24)
-- ERP & Software Licensing (29)
+- Health IT & Education IT (17)
+- GIS & Geospatial (28)
+- ERP & Software Licensing (33)
 
 ## Live site
 GitHub Pages: https://manojstars.github.io/gov-tenders-india/
