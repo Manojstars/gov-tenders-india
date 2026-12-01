@@ -581,12 +581,12 @@
       "Organisation / Buyer": "Gujarat Informatics Limited (GIL-IT Division)",
       "Ministry / State": "Gujarat",
       "Published Date": "05-Aug-2026",
-      "Bid Closing Date": "01-Dec-2026",
+      "Bid Closing Date": "07-Dec-2026",
       "Estimated Value": "₹100 Cr+ (estimate)",
       "EMD": "₹2,00,00,000",
       "Source Portal": "nProcure",
       "Source URL": "https://tenders.infralens.in/tender/hwt05082026-331499",
-      "Brief Scope": "Design, deployment, integration, operation and maintenance of an SD-WAN overlay over the existing GSWAN hybrid WAN across Gujarat; 11 corrigenda issued, deadline extended to 1 Dec 2026. Catch-up tender still open. Via mirror - verify on nProcure by Tender ID (Ref HWT05082026)."
+      "Brief Scope": "Design, deployment, integration, operation and maintenance of an SD-WAN overlay over the existing GSWAN hybrid WAN across Gujarat; 11 corrigenda issued, deadline extended to 1 Dec 2026. Catch-up tender still open. Via mirror - verify on nProcure by Tender ID (Ref HWT05082026).; Corrigendum-2 dated 30-Nov-2026 extended closing to 07-Dec-2026"
     },
     {
       "Category": "IT & IT Infrastructure",
@@ -1049,6 +1049,132 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderkart.in/tender/7ecc6bde-ab32-4721-bf43-9add564e40ec",
       "Brief Scope": "GeM IT agency services bid (Mumbai/Yavatmal); value Rs 2 Cr+ per FreeTender; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Re-Tender for Selection of OEM or Consortium of System Integrator and OEMs to Supply and Comprehensive Maintenance - Single and Dual Band Optical Network Terminals (ONTs) Across the State",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Information Technology Department, Govt of Tamil Nadu",
+      "Ministry / State": "Tamil Nadu",
+      "Published Date": "28-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "3000000",
+      "Source Portal": "TNTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-re-tender-selection-oem-or-consortium-system-integrator-and-oems-supply-and-comprehensi-92154b2/",
+      "Brief Scope": "Supply and comprehensive maintenance of single and dual band Optical Network Terminals (ONTs) across Tamil Nadu; via mirror (TendersOnTime ref 153179314) - verify on TNTenders by title"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Expression of Interest For Empanelment of Technology providers",
+      "Tender ID / Bid No": "2026_amrav_1356142_1",
+      "Organisation / Buyer": "RDD-CEO Amravati / Addl CEO, Zilla Parishad Amravati",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "19-Nov-2026",
+      "Bid Closing Date": "02-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderimpulse.com/government-tenders/india/expression-of-interest-for-empanelment-of-technology-providers-16636141",
+      "Brief Scope": "EOI for empanelment of technology providers (IT services, provider services, application service providers) for Zilla Parishad Amravati; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Bid for Procurement of Laptop on behalf of Various Government Departments/Boards/Corporations/Offices within the State of Gujarat",
+      "Tender ID / Bid No": "362573",
+      "Organisation / Buyer": "Gujarat Informatics Limited (GIL)",
+      "Ministry / State": "Gujarat",
+      "Published Date": "04-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "640000",
+      "Source Portal": "nProcure",
+      "Source URL": "https://tenderlelo.com/tender/ep-9500362573/",
+      "Brief Scope": "Procurement of laptops for various government departments/boards/corporations/offices in Gujarat; tender ref HWT04112026; deadline extended twice from 25 Nov to 8 Dec 2026; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "E Tender For Selection Of Agency For Annual Digital infrastructure, Application Continuity, Cyber Security And Dedicated On Site Technical Support For Karnataka Varthe And Allied Digital Platforms",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Information and Public Relations, Govt of Karnataka",
+      "Ministry / State": "Karnataka",
+      "Published Date": "27-Nov-2026",
+      "Bid Closing Date": "04-Dec-2026",
+      "Estimated Value": "3000000",
+      "EMD": "60000",
+      "Source Portal": "KPPP",
+      "Source URL": "https://www.tendersontime.com/india/details/e-tender-for-selection-of-agency-for-annual-digitalinfrastructure-application-continuity-cyber-sec-920221e/",
+      "Brief Scope": "Annual digital infrastructure, application continuity, cyber security and dedicated on-site technical support for Karnataka Varthe and allied digital platforms; via mirror (TendersOnTime ref 153100830) - verify on KPPP by title"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Upgradation/Replacement of existing Substation Automation System at 220KV Jawaharnagar GIS",
+      "Tender ID / Bid No": "2026_aegcl_54780_1",
+      "Organisation / Buyer": "Assam Electricity Grid Corporation Ltd (AEGCL)",
+      "Ministry / State": "Assam",
+      "Published Date": "03-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "20700000",
+      "EMD": "413000",
+      "Source Portal": "Assam Tenders",
+      "Source URL": "https://tenders.infralens.in/tender/upgradation-replacement-of-existing-substation-automation-system-at-22-2026-aegcl-54780-1",
+      "Brief Scope": "Upgradation/replacement of substation automation system including SAS software, gateway software, metering workstations and 7-year AMC at 220KV Jawaharnagar GIS; ref AEGCL/MD/Tech-418/SAS Upgradation/Jawaharnagar GIS/BID; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Additional Desktop Computers and Additional IT Equipment for ASU",
+      "Tender ID / Bid No": "2026_seede_54833_1",
+      "Organisation / Buyer": "Skill Employment and Entrepreneurship Department - Assam Skill University Project (ADB funded)",
+      "Ministry / State": "Assam",
+      "Published Date": "06-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "17000000",
+      "EMD": "340000",
+      "Source Portal": "Assam Tenders",
+      "Source URL": "https://tender.zoltwic.com/t/b16277e7-cdb8-4bfc-a602-95f879c172d8",
+      "Brief Scope": "Additional desktop computers and IT equipment for Assam Skill University, Mangaldai; ref GS02/ASU/SoT/090; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "System Automation Works under World Bank",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Himachal Pradesh State Electricity Board Limited (HPSEBL)",
+      "Ministry / State": "Himachal Pradesh",
+      "Published Date": "28-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "750000000",
+      "EMD": "15000000",
+      "Source Portal": "HP Tenders",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-system-automation-works-under-world-bank-9215235/",
+      "Brief Scope": "System automation works under World Bank programme (software package and information systems); via mirror (TendersOnTime ref 153178677) - verify on HP Tenders by title"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Custom Bid for Services - IT services",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Indian Railways",
+      "Ministry / State": "Ministry of Railways",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderset.in/tender/01a21238-73b6-7014-a51c-454d2dd4dd22/custom-bid-for-services-it-services",
+      "Brief Scope": "Custom bid for IT services; via mirror - verify on GeM by title"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of Agency for IT Projects - Milestone Basis",
+      "Tender ID / Bid No": "gem/2026/b/8272408",
+      "Organisation / Buyer": "Telecommunications Consultants India Ltd",
+      "Ministry / State": "Ministry of Communications",
+      "Published Date": "13-Nov-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "500000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderlelo.com/tender/gem-2026-b-8272408/",
+      "Brief Scope": "Hiring of agency for IT projects on milestone basis, delivery Delhi; corrigendum 30-Nov-2026 extended closing 04-Dec -> 11-Dec-2026; via mirror - verify on GeM by Bid No"
     }
   ],
   "Security & Governance": [
@@ -1191,6 +1317,34 @@
       "Source Portal": "NTPC Portal",
       "Source URL": "https://tenderkart.in/tender/31abbd5b-9c44-4f71-b3e2-b70e96b01a01",
       "Brief Scope": "AI-based ANPR + CCTV system with analytics platform and digital fencing at NTPC Solapur; via mirror; verify on NTPC portal by Tender ID"
+    },
+    {
+      "Category": "Security & Governance",
+      "Tender Title": "Supply and Installation of CCTV Video Management System with Server",
+      "Tender ID / Bid No": "360798",
+      "Organisation / Buyer": "Institute of Kidney Diseases and Research Centre (Health and Family Welfare Department, Gujarat)",
+      "Ministry / State": "Gujarat",
+      "Published Date": "02-Nov-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "743400",
+      "EMD": "Not stated",
+      "Source Portal": "nProcure",
+      "Source URL": "https://govttenderhub.com/tender/567121-suppy-and-installation-of-cctv-video-management-system-with-server",
+      "Brief Scope": "Supply and installation of CCTV video management system with server, cameras, NVR, storage and networking at IKDRC Ahmedabad; ref IKDRC/N-8/RC/2026-27; via mirror"
+    },
+    {
+      "Category": "Security & Governance",
+      "Tender Title": "EOI Invitation For Selection of an Implementation Partner for SITC and O and M of Integrated Smart Surveillance System",
+      "Tender ID / Bid No": "2026_ksedc_888293_1",
+      "Organisation / Buyer": "Kerala State Electronics Development Corporation Ltd (KELTRON)",
+      "Ministry / State": "Kerala",
+      "Published Date": "12-Nov-2026",
+      "Bid Closing Date": "04-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "200",
+      "Source Portal": "Kerala eTenders",
+      "Source URL": "https://govttenderhub.com/tender/686012-eoi-invitiation-for-selection-of-an-implementation-partner-for-sitc",
+      "Brief Scope": "EOI for implementation partner for supply, installation, testing, commissioning and O&M of Integrated Smart Surveillance System; ref KSEDC/CM/CHN/EOI/2026-27/01; via mirror"
     }
   ],
   "Auditing": [
@@ -1759,6 +1913,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.tendersontime.com/india/details/hiring-consultants-milestonedeliverable-based-project-managment-dprrfp-preparation-bid-qty-91d6138/",
       "Brief Scope": "Project management consultancy incl. DPR, RFP preparation and bid process management, Lucknow; ePBG 5% for 4 months; via mirror (TendersOnTime) - verify on GeM by title, bid no. gated on mirror"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Hiring of Consultants - Milestone/Deliverable Based - Consultant for Sustainability Strategy Development",
+      "Tender ID / Bid No": "gem/2026/b/8242977",
+      "Organisation / Buyer": "NTPC Limited",
+      "Ministry / State": "Ministry of Power",
+      "Published Date": "11-Nov-2026",
+      "Bid Closing Date": "02-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "100000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-50WE2rrvkW",
+      "Brief Scope": "Consultant for sustainability strategy development, sustainability/BRSR report and ESG assessment/rating improvement; Limited Tender - shortlisted vendors only; via mirror - verify on GeM by Bid No"
     }
   ],
   "AI Literacy": [
@@ -1987,6 +2155,34 @@
       "Source Portal": "eProcure",
       "Source URL": "https://tenders.infralens.in/tender/selection-of-partner-for-ai-powered-railway-route-planning-2026-rtcil-856522-1",
       "Brief Scope": "EOI for partner for AI-powered railway route planning, DPR creation, LiDAR survey, engineering document generation and platform integration/customisation; corrigendum 26-Nov-2026; via mirror - verify on eProcure (CPPP) by Tender ID; Ref RailTel/SR/SC/Mktg/2026-27/EoI/034"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Artificial Intelligence Based Drill Training and Assessment",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Indian Army",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "09-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "100000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/tender/e9f5b8ba-6eb6-479c-867e-1558b50484ea",
+      "Brief Scope": "AI Based Drill Analytics Platform perpetual site licence plus cameras, NVR, servers and workstations for drill training and assessment at 1 EME Centre, Ranga Reddy; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Establishment Supply and Implementation of a Centralized E Command Centre Agentic AI for UCSP for 5Y",
+      "Tender ID / Bid No": "2026_eb_715343_2",
+      "Organisation / Buyer": "TNEB Limited (TANGEDCO, CE-Information Technology)",
+      "Ministry / State": "Tamil Nadu",
+      "Published Date": "27-Oct-2026",
+      "Bid Closing Date": "02-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "1170000",
+      "Source Portal": "TNTenders",
+      "Source URL": "https://app.atlenza.com/tender/establishment-supply-and-implementation-of-a-centralized-e-command-5565c8481e6c47598958867d702492d6",
+      "Brief Scope": "Centralized e-Command Centre with Agentic AI for UCSP, 5-year period (1825 days); AI and analytics work; deadline extended 24 Nov to 2 Dec 2026 via corrigendum; via mirror"
     }
   ],
   "E-Governance": [
@@ -2199,6 +2395,48 @@
       "Source Portal": "HP Tenders",
       "Source URL": "https://tenderhut.in/tender/hp_etender/2026-doa-146588-1",
       "Brief Scope": "Design, development, implementation and support of a blockchain-enabled digital agriculture platform for natural farming; corrigendum issued, deadline extended to 08 Dec; via mirror - verify on HP Tenders by Tender ID"
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "AMC_EGOV_2026_27/03 - Annual Maintenance Contract for E-Governance systems",
+      "Tender ID / Bid No": "364480",
+      "Organisation / Buyer": "Ahmedabad Municipal Corporation - Urban Development and Urban Housing Department, E-Governance",
+      "Ministry / State": "Gujarat",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "nProcure",
+      "Source URL": "https://tenderhut.in/tender/gujarat_nprocure/364480",
+      "Brief Scope": "AMC of e-governance systems (Software & IT Services) for Ahmedabad Municipal Corporation; ref AMC_EGOV_2026_27/03; via mirror - verify on nProcure by Tender ID"
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "For Selection of an Agency for Integrated 3 Nos. Citizen Facilitation Centre (CFC), Doorstep Delivery of Municipal Services, Property Tax Digital Communication, SMS, Calls, WhatsApp Services",
+      "Tender ID / Bid No": "2026_hry_560284_1",
+      "Organisation / Buyer": "Municipal Committee Sirsa (Urban Local Bodies, Haryana)",
+      "Ministry / State": "Haryana",
+      "Published Date": "13-Nov-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "100000",
+      "Source Portal": "Haryana eTenders",
+      "Source URL": "https://govttenderhub.com/tender/700351-for-selection-of-an-agency-for-integrated-3-nos-citizen-facilitation",
+      "Brief Scope": "Agency for 3 integrated Citizen Facilitation Centres, doorstep delivery of municipal services, property tax digital communication via SMS/calls/WhatsApp for MC Sirsa; via mirror"
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "Selection of System Integrator for CCTNS 2.0 Migration Enhancement Upgradation and Maintenance of the Andhra Pradesh CCTNS Project",
+      "Tender ID / Bid No": "2026_andhrapr_1005291_1",
+      "Organisation / Buyer": "Andhra Pradesh Technology Services Limited (APTS)",
+      "Ministry / State": "Andhra Pradesh",
+      "Published Date": "27-Oct-2026",
+      "Bid Closing Date": "04-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "1600000",
+      "Source Portal": "AP eProc",
+      "Source URL": "https://tenders.infralens.in/tender/selection-of-system-integrator-for-cctns-2-0-migration-1005291",
+      "Brief Scope": "System Integrator for CCTNS 2.0 migration, enhancement, upgradation and maintenance of the Andhra Pradesh Crime and Criminal Tracking Network System; mirror estimates value at Rs 10 Cr+; ref ITC51-15027/27/2026-PROC-APTS; via mirror"
     }
   ],
   "Website Building": [
@@ -3487,6 +3725,20 @@
       "Source Portal": "MahaTenders",
       "Source URL": "https://www.eprocurementtenders.co.in/searchresult/?st=txt&sf=0&sd=implementation-tenders",
       "Brief Scope": "System Integrator for implementation and maintenance of Integrated Transit Management System (ITMS) and Transit Management Centre (TMC) for the proposed Dhule Municipal Transport Services; via mirror - verify on MahaTenders by title"
+    },
+    {
+      "Category": "Smart City & Digital Transformation",
+      "Tender Title": "ICT Based Monitoring System for Solid Waste Management and Property Tax User Charge in Nagar Parishad Chand, Comprising the Household Survey, QR Plates, Web Dashboard, Mobile Applications, Citizen Interface, Hosting and Support, Training, and Awareness",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Nagar Parishad Chand (Urban Administration and Development, Madhya Pradesh)",
+      "Ministry / State": "Madhya Pradesh",
+      "Published Date": "06-Nov-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "3000000",
+      "EMD": "22500",
+      "Source Portal": "MPTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/ict-based-monitoring-system-solid-waste-management-and-property-tax-user-charge-nagar-parishad-chand-9115118/",
+      "Brief Scope": "ICT-based monitoring system for solid waste management and property tax user charge: household survey, QR plates, web dashboard, mobile apps, citizen interface, hosting, support and training; via mirror (TendersOnTime ref 152129816) - verify on MPTenders by title"
     }
   ],
   "Cybersecurity - VAPT & SOC": [
@@ -3811,6 +4063,20 @@
       "Source Portal": "Bihar eProc",
       "Source URL": "https://www.tendersontime.com/india/details/siem-and-soar-software-qty-1-913840f/",
       "Brief Scope": "Supply of SIEM and SOAR software (Qty 1) for Bihar Police Building Construction Corporation; closes today; via mirror - verify on Bihar eProc by title"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "RFP for Selection of a Vendor for Design, Build, Operate for 5 Years and Transfer (DBOT) Security Operation Center (SOC) for Goa State",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Information Technology, Govt of Goa",
+      "Ministry / State": "Goa",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "2500000",
+      "Source Portal": "Goa eProc",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-rfp-selection-vendor-design-build-operate-5-years-and-transfer-dbot-security-operat-918f734/",
+      "Brief Scope": "Design, build, operate for 5 years and transfer a Security Operation Center (SOC) for Goa State; via mirror (TendersOnTime ref 152631092) - verify on Goa eProc by title"
     }
   ],
   "Health IT & Education IT": [
@@ -4023,6 +4289,34 @@
       "Source Portal": "Telangana eProc",
       "Source URL": "https://tenderkart.in/tender/8b199fdf-e824-489d-999c-2103c4226621",
       "Brief Scope": "Service provider for automation of the Examination Branch - design, development, operation and maintenance of Examination Management Modules of Kakatiya University, Warangal; via mirror - verify on Telangana eProc by title"
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Software Support Services 2.0 - Research Submission Management System and Mobile App for Research Cell, SGPGIMS (Online Research Submission and Evaluation System)",
+      "Tender ID / Bid No": "gem/2026/b/8297750",
+      "Organisation / Buyer": "Sanjay Gandhi Post Graduate Institute of Medical Sciences Lucknow",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "20-Nov-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "1062000",
+      "EMD": "10620",
+      "Source Portal": "GeM",
+      "Source URL": "http://tenderkart.in/tender/eafe2c90-dae7-4cf8-9f0c-c62305734f3d",
+      "Brief Scope": "Software support services for Research Submission Management System and Mobile App (application software, planning, implementation, maintenance, proactive monitoring, optimisation) for SGPGIMS Research Cell; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Request for Proposal (RFP) for Selection of a System Integrator for Supply and Establishment of ICT Labs 1,589 in Government Schools in Maharashtra",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Maharashtra Information Technology Corporation Ltd",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "04-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "17208788",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-request-proposal-rfp-selection-system-integrator-supply-and-establishment-ict-labs-1-91f2b65/",
+      "Brief Scope": "System Integrator to supply and establish 1,589 ICT Labs in government schools across Maharashtra; 180-day bid validity; via mirror (TendersOnTime ref 153037669) - verify on MahaTenders by title"
     }
   ],
   "GIS & Geospatial": [
@@ -4445,6 +4739,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.quantproc.com/tender/45910/as-per-bid-document-attached-atc-as-per-bid-ministry-of-water-resources",
       "Brief Scope": "GIS related survey services as per ATC for NMCG; high-value bid; closes 4 Dec 2026 5:30 PM IST; via mirror (QuantProc) - verify on GeM by Bid No"
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Indo ESRI India GIS Academy Program (Indo EIGAP) Software Qty-01",
+      "Tender ID / Bid No": "gem/2026/b/8298215",
+      "Organisation / Buyer": "Department of Higher Education",
+      "Ministry / State": "Ministry of Education",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10193845",
+      "Brief Scope": "Indo ESRI India GIS Academy Program (Indo EIGAP) software, quantity 1, for Department of Higher Education"
     }
   ],
   "ERP & Software Licensing": [
@@ -4881,6 +5189,20 @@
       "Source Portal": "AP eProc",
       "Source URL": "https://tenderkart.in/tender/19fbaaca-6352-4d03-b6dc-23b249ef8c68",
       "Brief Scope": "Service provider for design, development, implementation, ingestion of digitised records, hosting and managed services of the AI-embedded Departmental ERP Platform Wave 4 on Microsoft Azure; via mirror - verify on AP eProc by ref no."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Supplying of Autodesk AutoCAD-including specialised toolsets AD Commercial New Single-user ELD 3 Years subscription for Head Quarter, Design Office and Four Site Offices of APGCL",
+      "Tender ID / Bid No": "2026_apgcl_55169_1",
+      "Organisation / Buyer": "Assam Power Generation Company Limited (APGCL)",
+      "Ministry / State": "Assam",
+      "Published Date": "24-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Assam Tenders",
+      "Source URL": "https://tenderinfo.com/tenders/2026_APGCL_55169_1",
+      "Brief Scope": "Autodesk AutoCAD with specialised toolsets, 3-year commercial single-user subscription for APGCL HQ, design office and four site offices; ref APGCL/CGM (H and C)12026-27/AutoCAD/13; via mirror"
     }
   ]
 }
