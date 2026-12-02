@@ -1217,6 +1217,132 @@
       "Source Portal": "Uttarakhand eProc",
       "Source URL": "https://www.biddetail.com/latest-tenders/120902390$db8c3b8b-866e-4deb-8170-720beece796e",
       "Brief Scope": "Hardware and software for Panjiyan Seva Kendra / SRO offices (12 offices); Tender ID shown is the aggregator's reference - verify on Uttarakhand eProc by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis (Research Management System)",
+      "Tender ID / Bid No": "gem/2026/b/8249291",
+      "Organisation / Buyer": "Information Technology and Electronics Department Uttar Pradesh (UPTRON Powertronics Limited)",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "17-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "6000000",
+      "EMD": "60000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderlelo.com/tender/gem-2026-b-8249291/",
+      "Brief Scope": "Research Management System for Swami Shukdevanand University, Shahjahanpur over 3 years: scholar registration, document scrutiny, entrance results, guide allotment, synopsis approval, thesis/plagiarism tracking, examiner evaluation, viva workflow, digital repository, dashboards and MIS; onsite, Delhi/UP; closing extended 3 times, latest 2 Dec 2026; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis (Smart Class Project)",
+      "Tender ID / Bid No": "gem/2026/b/8242252",
+      "Organisation / Buyer": "Shreetron India Limited",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "04-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "2800000000",
+      "EMD": "84000000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenders.infralens.in/gem/hiring-of-agency-for-it-projects-8242252",
+      "Brief Scope": "Selection of implementing agency for smart class project in 14,429 schools under Basic Education Department, Govt of UP; milestone-based IT agency contract; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of IT Professional Service for Development of Software/Applications and Maintenance of CPWD Websites",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Central Public Works Department (CPWD)",
+      "Ministry / State": "Delhi",
+      "Published Date": "23-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "9937824",
+      "EMD": "Not stated",
+      "Source Portal": "eProcure",
+      "Source URL": "https://www.eprocurementtenders.co.in/details/26112324130/",
+      "Brief Scope": "Hiring of IT professional service for development of software/applications, operation/upkeep/updating and running and maintenance of CPWD websites in the office of DDG (ERP), Vidyut Bhawan, New Delhi; tender ID not shown on mirror - verify on portal by title; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Selection of System Integrator for the Annual Maintenance of Pavitra Portal",
+      "Tender ID / Bid No": "2026_mscep_1358429_1",
+      "Organisation / Buyer": "Maharashtra State Council of Examinations, Pune",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "0",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderinfo.com/tenders/2026_MSCEP_1358429_1",
+      "Brief Scope": "Annual maintenance of Pavitra Portal along with customisation for Maharashtra State Council of Examinations, Pune; via mirror - verify on MahaTenders by Tender ID."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Implementation and Maintenance of FRAMS (Facial Recognition Attendance Management System)",
+      "Tender ID / Bid No": "749770",
+      "Organisation / Buyer": "TGTS — School Education Department, Government of Telangana",
+      "Ministry / State": "Telangana",
+      "Published Date": "19-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "20000000",
+      "EMD": "2000000",
+      "Source Portal": "Telangana eProc",
+      "Source URL": "https://tenderkart.in/tender/8f9ca2e5-3920-4f97-8a39-5d9be0d2a186",
+      "Brief Scope": "Implementation and maintenance of Facial Recognition Attendance Management System (FRAMS) for the School Education Department, Government of Telangana; via mirror - verify on tender.telangana.gov.in by Tender ID."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Procurement of Subscription Based Active Directory Management Reporting",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Oil and Natural Gas Corporation Limited (ONGC)",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹78,000",
+      "Source Portal": "ONGC Portal",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-custom-bid-services-procurement-subscription-based-active-directory-management-report-91f539b/",
+      "Brief Scope": "Subscription-based Active Directory management reporting, qty 1; via mirror (TendersOnTime) - verify on ONGC portal by title; TOT Ref 153047963"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Computing Systems for LCH Simulators",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Hindustan Aeronautics Limited (HAL)",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "13-Nov-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "HAL Portal",
+      "Source URL": "https://www.tendersontime.com/india/details/computing-systems-for-lch-simulators-9163cee/",
+      "Brief Scope": "Computing systems for LCH simulators, Bengaluru; via mirror (TendersOnTime) - verify on HAL portal by title; TOT Ref 152452334"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Setting Up of Edge Infrastructure, Durgapur Steel Plant",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Steel Authority of India Limited (SAIL), Durgapur Steel Plant",
+      "Ministry / State": "Ministry of Steel",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹10,00,000",
+      "Source Portal": "SAIL Portal",
+      "Source URL": "https://tenderkart.in/tenders/infrastructure/active",
+      "Brief Scope": "Setting up of edge infrastructure at Durgapur Steel Plant; via mirror (TenderKart listing page) - verify on SAIL portal by title; published date not shown on mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "IT Infrastructure Up-gradation",
+      "Tender ID / Bid No": "bs-10667575",
+      "Organisation / Buyer": "Steel Authority of India Limited",
+      "Ministry / State": "Karnataka",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "22-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "IT infrastructure up-gradation at SAIL; via BidShakti mirror - verify on portal by BidShakti ref BS-10667575."
     }
   ],
   "Security & Governance": [
@@ -1487,6 +1613,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.quantproc.com/tender/5231188/cag-empaneled-audit-or-ca-firm-medical-health-and-family-uttar-pradesh",
       "Brief Scope": "Financial audit services - concurrent audit by CAG-empanelled audit / CA firm; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Auditing",
+      "Tender Title": "Hiring of Consultants - Carrying out T4S Audit of BPCL MP State Locations",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Bharat Petroleum Corporation Limited (BPCL)",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas",
+      "Published Date": "17-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BPCL Portal",
+      "Source URL": "https://www.tendersontime.com/india/details/hiring-consultants-milestonedeliverable-based-carrying-out-t4s-audit-bpcl-mp-state-locat-qty-918aef0/",
+      "Brief Scope": "T4S audit of BPCL Madhya Pradesh state locations; milestone/deliverable-based consultants; via mirror (TendersOnTime) - verify on BPCL portal by title; TOT Ref 152612592"
     }
   ],
   "Project Management Unit (PMU)": [
@@ -1899,6 +2039,34 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderdekho.com/tender-detail/td-50WE2rrvkW",
       "Brief Scope": "Consultant for sustainability strategy development, sustainability/BRSR report and ESG assessment/rating improvement; Limited Tender - shortlisted vendors only; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Project Management Consultancy Services (PMC-4) for LLDPE/HDPE (Swing) Unit, PVC and Butene-1 under the Paradip Petrochemical Complex (PDPC) Project",
+      "Tender ID / Bid No": "spn/c077-000-la-t-9501/01",
+      "Organisation / Buyer": "Indian Oil Corporation Limited (IOCL)",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹58,26,000",
+      "Source Portal": "IOCL Portal",
+      "Source URL": "https://www.tendersontime.com/india/details/corrigendum-spnc077-000-la-t-950101-project-management-consultancy-services-pmc-4-lldpehdpe-918f6b8/",
+      "Brief Scope": "PMC services for LLDPE/HDPE (swing) unit, PVC and Butene-1 under the Paradip Petrochemical Complex project; via mirror (TendersOnTime) - verify on IOCL portal by tender ref"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "RFP-121-IND-2026 - Engagement of Agency for Strategic Advisory Support for Circular Economy Partnerships",
+      "Tender ID / Bid No": "rfp-121-ind-2026",
+      "Organisation / Buyer": "UNDP India",
+      "Ministry / State": "India",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/323652",
+      "Brief Scope": "UNDP India seeks an agency for strategic advisory support for circular economy partnerships; published 25-Nov-2026 (just before the Dec 1 window) but still open; proposals via UN Quantum supplier portal."
     }
   ],
   "AI Literacy": [
@@ -2197,6 +2365,48 @@
       "Source Portal": "UNGM",
       "Source URL": "https://www.ungm.org/Public/Notice/323264",
       "Brief Scope": "Re-tender: develop the Better Work Smart Toolbox — an AI-powered system for managing and customizing training and advisory tools for the ILO Better Work programme; bids via ILO e-Sourcing (ref rfx_14094_ROAP); beneficiary countries are multiple Asia-Pacific destinations; via mirror (UNGM)"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "RFP for AI-Based Depot Management and Vehicle Planning, Scheduling & Dispatch Systems for UPSRTC",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "U.P. State Road Transport Corporation (UPSRTC)",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "04-Nov-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "300000000",
+      "EMD": "6000000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://upsrtc.up.gov.in/en/tenders",
+      "Brief Scope": "AI-based Depot Management System (DMS) and Vehicle Planning, Scheduling & Dispatch System (VPSD) for UPSRTC across 115-120 depots; ~Rs 30 Cr under MoRTH ITS scheme; portal Tender ID not surfaced - verify on etender.up.nic.in by title."
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "AI-Based Video Analytics System for Safety Surveillance at Plate Mill",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Steel Authority of India Limited (SAIL), Bhilai Steel Plant",
+      "Ministry / State": "Ministry of Steel",
+      "Published Date": "27-Nov-2026",
+      "Bid Closing Date": "15-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "SAIL Portal",
+      "Source URL": "https://www.tendersontime.com/india/details/ai-based-video-analytics-system-safety-surveillance-plate-mill-920e0a9/",
+      "Brief Scope": "AI-based video analytics system for safety surveillance at Plate Mill; via mirror (TendersOnTime) - verify on SAIL portal by title; TOT Ref 153149609"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "GPU Accelerated Artificial Intelligence Platform",
+      "Tender ID / Bid No": "bs-10708185",
+      "Organisation / Buyer": "Department of Military Affairs",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "GPU-accelerated AI platform procurement; via BidShakti mirror - verify on portal by BidShakti ref BS-10708185."
     }
   ],
   "E-Governance": [
@@ -2437,6 +2647,76 @@
       "Source Portal": "WBTenders",
       "Source URL": "https://tenderdekho.com/tender-detail/td-0wouWX9CTX",
       "Brief Scope": "Service provider to conduct computer-based type tests for various PSCWB recruitment examinations (2nd call); via mirror - verify on WBTenders by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "Selection of DSP for E-District",
+      "Tender ID / Bid No": "2026_cegup_1195222_1",
+      "Organisation / Buyer": "Centre for e-GOVERNANCE U.P. — DeGS Rae Bareli",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "19-Nov-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "5000000",
+      "EMD": "500000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenderimpulse.com/government-tenders/india/selection-of-dsp-for-edistrict-16594910",
+      "Brief Scope": "Selection of District Service Provider (DSP) for e-District services, Raebareli; via mirror - verify on etender.up.nic.in by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "DSP Selection under CSC 4.0 in Mathura District",
+      "Tender ID / Bid No": "2026_cegup_1209931_1",
+      "Organisation / Buyer": "Centre for e-GOVERNANCE U.P. — DeGS Mathura",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenderinfo.com/tenders/2026_CEGUP_1209931_1",
+      "Brief Scope": "Selection of District Service Providers for establishment and operations of Common Service Centres / Jan Seva Kendra in Mathura district (CSC 4.0); via mirror - verify on etender.up.nic.in by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "DSP Selection under CSC 4.0 Basti District",
+      "Tender ID / Bid No": "2026_cegup_1208707_1",
+      "Organisation / Buyer": "Centre for e-GOVERNANCE U.P. — DeGS Basti",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "14-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "25000000",
+      "EMD": "500000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenders.infralens.in/tender/request-for-proposal-for-the-selection-of-district-service-2026-cegup-1208707-1",
+      "Brief Scope": "Selection of District Service Providers for establishment and operations of Common Service Centres / Jan Suvidha Kendra in Basti district (CSC 4.0); via mirror - verify on etender.up.nic.in by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "DSP Selection under CSC 4.0 in Fatehpur District",
+      "Tender ID / Bid No": "2026_cegup_1210597_1",
+      "Organisation / Buyer": "Centre for e-GOVERNANCE U.P. — DeGS Fatehpur",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "20-Nov-2026",
+      "Bid Closing Date": "15-Dec-2026",
+      "Estimated Value": "5000000",
+      "EMD": "500000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenders.infralens.in/tender/request-for-proposal-for-the-selection-of-district-service-2026-cegup-1210597-1",
+      "Brief Scope": "Selection of District Service Providers for establishment and operations of Common Service Centres / Jan Suvidha Kendra in Fatehpur district (CSC 4.0); via mirror - verify on etender.up.nic.in by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "DSP Selection under CSC 4.0 Varanasi District",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Centre for e-GOVERNANCE U.P. — DeGS Varanasi",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "10-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "500000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenderkart.in/tender/6587eb95-a8ed-4e43-85cb-aedde053dda5",
+      "Brief Scope": "Selection of District Service Providers for establishment and operations of Common Service Centres / Jan Seva Kendra in Varanasi district (CSC 4.0); portal Tender ID not surfaced by mirrors - verify on etender.up.nic.in by title."
     }
   ],
   "Website Building": [
@@ -2691,6 +2971,34 @@
       "Source Portal": "UNGM",
       "Source URL": "https://www.ungm.org/Public/Notice/323223",
       "Brief Scope": "Digital project management services for migration of the UPU public website to a new content management system (CMS), 12-month contract renewable on performance; via mirror (UNGM)"
+    },
+    {
+      "Category": "Website Building",
+      "Tender Title": "Design, Development, Deployment, Operation, and Maintenance of E-Mobility Portal and App (EV charging) for the State of West Bengal",
+      "Tender ID / Bid No": "wbsedcl/project-iii/evcs/app/01",
+      "Organisation / Buyer": "West Bengal State Electricity Distribution Company Ltd (WBSEDCL) — Project-III Department",
+      "Ministry / State": "West Bengal",
+      "Published Date": "24-Nov-2026",
+      "Bid Closing Date": "20-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://procuretap.com/bid/399744",
+      "Brief Scope": "Design, development, deployment, operation and maintenance of E-Mobility Portal and App (EV charging) for West Bengal; via mirror - verify on wbtenders.gov.in by NIT No. WBSEDCL/Project-III/EVCS/App/01."
+    },
+    {
+      "Category": "Website Building",
+      "Tender Title": "Selection of IT Agency for Development and Implementation of Cashless Digital SARAS Mela Application",
+      "Tender ID / Bid No": "2026_spem_891680_2",
+      "Organisation / Buyer": "State Poverty Eradication Mission (Kudumbashree) — District Mission Office, Malappuram",
+      "Ministry / State": "Kerala",
+      "Published Date": "23-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Kerala eTenders",
+      "Source URL": "https://tenderinfo.com/tenders/2026_SPEM_891680_2",
+      "Brief Scope": "Selection of IT agency to develop and implement a cashless digital SARAS Mela application for Kudumbashree District Mission, Malappuram; via mirror - verify on etenders.kerala.gov.in by Tender ID."
     }
   ],
   "Data, Analytics & BI": [
@@ -2805,6 +3113,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://ibid.win/tender/gem-tender-hiring-consultants-milestone-deliverable-financial-services-3833663",
       "Brief Scope": "Subscription of data aggregator services provider (offsite, as per RFP); ePBG 5% for 39 months; pre-bid 01 Dec 2026; via mirror — verify on portal by Bid No"
+    },
+    {
+      "Category": "Data, Analytics & BI",
+      "Tender Title": "Advanced Visualisation and High Performance Data Analytics Infrastructure",
+      "Tender ID / Bid No": "bs-10678748",
+      "Organisation / Buyer": "Department of Military Affairs",
+      "Ministry / State": "Central (GeM)",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "Advanced visualisation and high-performance data analytics infrastructure; closes tomorrow; via BidShakti mirror - verify on portal by BidShakti ref BS-10678748."
     }
   ],
   "Cloud Services": [
@@ -3017,6 +3339,34 @@
       "Source Portal": "WBTenders",
       "Source URL": "https://digikarya.com/tender-news/cmwr1l7id07ewo6imz3l15xoq",
       "Brief Scope": "Hiring of AWS cloud server infrastructure for hosting the Career Guidance Portal; via mirror - verify on WBTenders by Tender ID."
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Virtual Machine (Compute) - Government Community Cloud (GCC); Ubuntu Operating System",
+      "Tender ID / Bid No": "gem/2026/b/8249116",
+      "Organisation / Buyer": "Textiles Committee",
+      "Ministry / State": "Ministry of Textiles",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "Not stated",
+      "Estimated Value": "Not stated",
+      "EMD": "24000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-4JrYUs5qGu",
+      "Brief Scope": "Virtual Machine (Compute) on Government Community Cloud (GCC) with Ubuntu OS, web server and primary DC hosting in Mumbai, 16-month duration; pre-bid 16 Nov 2026; closing date not shown on mirror - verify on portal by Bid No; via mirror"
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Custom Bid for Services - Selection of Managed Service Provider (MSP) for Cloud Hosting and Management",
+      "Tender ID / Bid No": "bs-10658571",
+      "Organisation / Buyer": "Department of Higher Education",
+      "Ministry / State": "Bihar",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "22-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "Selection of managed service provider for cloud hosting and management; via BidShakti mirror - verify on portal by BidShakti ref BS-10658571."
     }
   ],
   "Digitization & Document Mgmt": [
@@ -3541,6 +3891,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderlelo.com/tender/gem-2026-b-8260759/",
       "Brief Scope": "Offline classroom instructor-led advanced IT training (cyber security, cloud security, cyber forensics, AI), 28-day contract, Delhi; single-tender enquiry - only NIELIT eligible; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Training & Capacity Building",
+      "Tender Title": "Professional Training Services (Version 2) - offline; Weekdays",
+      "Tender ID / Bid No": "bs-10735830",
+      "Organisation / Buyer": "Social Welfare Department Chhattisgarh",
+      "Ministry / State": "Chhattisgarh",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "Offline weekday professional training services; via BidShakti mirror - verify on portal by BidShakti ref BS-10735830."
     }
   ],
   "Smart City & Digital Transformation": [
@@ -4063,6 +4427,48 @@
       "Source Portal": "Defence eProc",
       "Source URL": "https://www.tendersontime.com/india/details/cyber-security-audit-security-and-compliance-audit-qty-1-9200658/",
       "Brief Scope": "Cyber security audit — security and compliance audit for DQA (Armaments), Bengaluru; via mirror — verify on portal by title (portal not stated on mirror)"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Cyber Security Audit - ISAE 3402 Audit",
+      "Tender ID / Bid No": "gem/2026/b/8303378",
+      "Organisation / Buyer": "Department of Financial Services",
+      "Ministry / State": "Ministry of Finance",
+      "Published Date": "21-Nov-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10199819",
+      "Brief Scope": "Cyber Security Audit - ISAE 3402 Audit; limited tender (participation restricted)"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Revamping of Network and IT Infra with SOC and NOC",
+      "Tender ID / Bid No": "2026_bel_101304_1",
+      "Organisation / Buyer": "Bharat Electronics Limited (BEL), Bengaluru",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "₹100 Cr",
+      "EMD": "₹1,00,00,000",
+      "Source Portal": "BEL Portal",
+      "Source URL": "https://app.atlenza.com/tender/revamping-of-network-and-it-infra-with-soc-and-noc-37c89f37280e4bf9bf40c3293aac3ea0",
+      "Brief Scope": "Revamping of network and IT infrastructure with SOC and NOC; turnkey project implementation + 5-year O&M; 350-day work period; ref BEL/IN/NW-SOC/PMG/V1.0; via mirror (Atlenza) - verify on BEL portal by Tender ID; estimated value per Tender84 listing"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Cyber Security Audit - Infrastructure Audit",
+      "Tender ID / Bid No": "bs-10658586",
+      "Organisation / Buyer": "Central Armed Police Forces",
+      "Ministry / State": "Bihar",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "Infrastructure cyber security audit for Central Armed Police Forces; via BidShakti mirror - verify on portal by BidShakti ref BS-10658586. Distinct from GEM/2026/B/8280016 already in dataset (different closing date/state)."
     }
   ],
   "Health IT & Education IT": [
@@ -4289,6 +4695,34 @@
       "Source Portal": "MahaTenders",
       "Source URL": "https://www.tendersontime.com/india/details/corrigendum-request-proposal-rfp-selection-system-integrator-supply-and-establishment-ict-labs-1-91f2b65/",
       "Brief Scope": "System Integrator to supply and establish 1,589 ICT Labs in government schools across Maharashtra; 180-day bid validity; via mirror (TendersOnTime ref 153037669) - verify on MahaTenders by title"
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Selection of Agency for Consolidated Examination Technology Services",
+      "Tender ID / Bid No": "2026_msbsh_1357709_1",
+      "Organisation / Buyer": "Maharashtra State Board of Secondary and Higher Secondary Education, Pune",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "21-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "35500000",
+      "EMD": "Not stated",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-5BetKoVWEH",
+      "Brief Scope": "Consolidated examination technology services (components A-D) for MSBSHSE Pune for 3 years; via mirror - verify on MahaTenders by Tender ID."
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Custom Bid for Services - Comprehensive AMC of HMIS IT & Network Infrastructure at IGH",
+      "Tender ID / Bid No": "bs-10727725",
+      "Organisation / Buyer": "Steel Authority of India Limited",
+      "Ministry / State": "Central (GeM)",
+      "Published Date": "02-Dec-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "Comprehensive AMC of hospital management information system (HMIS) IT and network infrastructure at IGH; closes tomorrow; via BidShakti mirror - verify on portal by BidShakti ref BS-10727725."
     }
   ],
   "GIS & Geospatial": [
@@ -4725,6 +5159,20 @@
       "Source Portal": "MPTenders",
       "Source URL": "https://www.quantproc.com/tender/82871/inviting-expression-of-intrest-for-gis-based-field-madhya-pradesh-kshetra-bhopal",
       "Brief Scope": "EOI for GIS-based field survey, asset mapping, utility network GIS database creation and GIS application implementation with mapped assets and consumer indexing; via mirror - verify on MPTenders by Tender ID."
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Selection of Consultancy Firm for Formulation of GIS Based Master Plan for Class II Towns in Karnataka under AMRUT 2.0 for SUDA",
+      "Tender ID / Bid No": "2026_siraurba_93752_1",
+      "Organisation / Buyer": "Sira Urban Development Authority (SUDA), Government of Karnataka",
+      "Ministry / State": "Karnataka",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "20000000",
+      "EMD": "300000",
+      "Source Portal": "KPPP",
+      "Source URL": "https://tenders.infralens.in/tender/sruda-2026-27-se0003-93752",
+      "Brief Scope": "Selection of consultancy firm for GIS-based master plan for Class II towns in Karnataka under AMRUT 2.0; via mirror - verify on KPPP by Tender ID."
     }
   ],
   "ERP & Software Licensing": [
@@ -5189,6 +5637,48 @@
       "Source Portal": "BPCL Portal",
       "Source URL": "https://tenderkart.in/tender/0f995332-5e1c-450f-9b2b-9e71a14099a6",
       "Brief Scope": "Primavera software service, installation and service at BPCL Refinery; via mirror — verify on portal by title (bid number not shown on mirror; closing extended from 27-Nov-2026 to 04-Dec-2026 per mirror)"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Customized AMC/CMC for Pre-owned Products - Renewal of Microsoft SQL Server Software Assurance (SA) for Three Years",
+      "Tender ID / Bid No": "gem/2026/b/8302661",
+      "Organisation / Buyer": "Department of Financial Services",
+      "Ministry / State": "Ministry of Finance",
+      "Published Date": "21-Nov-2026",
+      "Bid Closing Date": "03-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10198999",
+      "Brief Scope": "Renewal of Microsoft SQL Server Software Assurance (SA) for three years; annual maintenance contract (AMC)"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Renewal of Software Assurance for Microsoft Products",
+      "Tender ID / Bid No": "2026_sebi_857523_1",
+      "Organisation / Buyer": "Securities and Exchange Board of India (SEBI)",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "5400000",
+      "EMD": "Not stated",
+      "Source Portal": "eProcure",
+      "Source URL": "https://tenderzenith.com/tenders/fa7f5997-185c-4262-b68b-54a6e5744b66/renewal-of-software-assurance-for-microsoft-products-india-in_epublish_gov_in_2026_sebi_857523_1/",
+      "Brief Scope": "Renewal of Software Assurance for Microsoft products; via mirror - verify on portal by Tender ID"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "PDF Editing and Management Software",
+      "Tender ID / Bid No": "bs-10674289",
+      "Organisation / Buyer": "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+      "Ministry / State": "Delhi",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BidShakti",
+      "Source URL": "https://bidshakti.in/find-tenders",
+      "Brief Scope": "PDF editing and management software procurement; via BidShakti mirror - verify on portal by BidShakti ref BS-10674289."
     }
   ]
 }
