@@ -1371,6 +1371,76 @@
       "Source Portal": "Odisha Tenders",
       "Source URL": "https://ocac.in/en/tender",
       "Brief Scope": "Establishment of video conferencing infrastructure at 58 sub-collector offices through the OSWAN backbone; verify on enivida.odisha.gov.in by Tender No; listing URL shared by OCAC tender page — verify on enivida.odisha.gov.in by Tender No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "CAMC of IT Infrastructure with manpower support at AAICLAS Kolkata for two years",
+      "Tender ID / Bid No": "GEM/2026/B/8306208",
+      "Organisation / Buyer": "AAI Cargo Logistics and Allied Services Co Ltd (AAICLAS)",
+      "Ministry / State": "Ministry of Civil Aviation",
+      "Published Date": "23-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10203271",
+      "Brief Scope": "Comprehensive annual maintenance contract for IT infrastructure with manpower support at AAICLAS Kolkata for two years."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Development of realistic environment configurator and scenario generation software",
+      "Tender ID / Bid No": "GEM/2026/B/8207373",
+      "Organisation / Buyer": "Department of Defence Research & Development",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "19-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10089034",
+      "Brief Scope": "Custom bid for services: development of realistic environment configurator and scenario generation software."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Unified Data Storage",
+      "Tender ID / Bid No": "GEM/2026/B/8304630",
+      "Organisation / Buyer": "Department of Scientific and Industrial Research (DSIR)",
+      "Ministry / State": "Ministry of Science and Technology",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10201281",
+      "Brief Scope": "Supply of unified data storage solution for DSIR."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis: Support and Development of LPG Applications",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Hindustan Petroleum Corporation Limited",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas",
+      "Published Date": "21-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "3270000",
+      "Source Portal": "HPCL Portal",
+      "Source URL": "https://tenderkart.in/tender/fac5fcf8-8e4b-48ef-81c5-370f51e34906",
+      "Brief Scope": "Hiring of agency for IT projects (milestone basis) - support and development of LPG applications; support and maintenance for 36 quantities each, hybrid deployment of core team. Via mirror - GeM bid doc 10198898; verify on GeM by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Supply of Fault Diagnostic and Data Analysis Terminal Core i5 All in one as per specs attached",
+      "Tender ID / Bid No": "Not stated (IREPS, PL 570193260043)",
+      "Organisation / Buyer": "North Western Railway",
+      "Ministry / State": "Ministry of Railways",
+      "Published Date": "12-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "11770",
+      "Source Portal": "IREPS",
+      "Source URL": "https://tenderkart.in/tender/a188276d-7a27-417d-be8b-b699aa202c08",
+      "Brief Scope": "Supply of 8 fault diagnostic and data analysis terminal Core i5 all-in-one PCs for SSE (Tele)/Bikaner, North Western Railway; 30-month warranty. Via mirror - verify on IREPS by item code PL 570193260043."
     }
   ],
   "Security & Governance": [
@@ -1555,6 +1625,20 @@
       "Source Portal": "MPTenders",
       "Source URL": "https://www.tendersontime.com/india/details/corrigendum-rfp-selection-agency-advisory-services-dpdp-compliance-9109e22/",
       "Brief Scope": "Selection of agency for advisory services for DPDP compliance; via mirror - verify on MP Tenders by title"
+    },
+    {
+      "Category": "Security & Governance",
+      "Tender Title": "Integrated Security Surveillance System Service - Theft Prevention, Remote Video Monitoring, Facility/Asset Protection, Monitor Operations, Vandalism Deterrence, Employee Safety, Parking Lots, Event",
+      "Tender ID / Bid No": "GEM/2026/B/8275555",
+      "Organisation / Buyer": "Department of Military Affairs",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "25-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10167454",
+      "Brief Scope": "Integrated security surveillance system service: theft prevention, remote video monitoring, facility/asset protection, monitoring operations, vandalism deterrence, employee safety, parking lots and event video surveillance."
     }
   ],
   "Auditing": [
@@ -1683,6 +1767,20 @@
       "Source Portal": "BPCL Portal",
       "Source URL": "https://www.tendersontime.com/india/details/hiring-consultants-milestonedeliverable-based-carrying-out-t4s-audit-bpcl-mp-state-locat-qty-918aef0/",
       "Brief Scope": "T4S audit of BPCL Madhya Pradesh state locations; milestone/deliverable-based consultants; via mirror (TendersOnTime) - verify on BPCL portal by title; TOT Ref 152612592"
+    },
+    {
+      "Category": "Auditing",
+      "Tender Title": "Financial Audit Services - Financial Reporting Framework, Audit report, Review of Financial Statements",
+      "Tender ID / Bid No": "GEM/2026/B/8187110",
+      "Organisation / Buyer": "Indian Institute of Management (IIM) Amritsar",
+      "Ministry / State": "Ministry of Education",
+      "Published Date": "23-Nov-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "1930000",
+      "EMD": "38700",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10065607",
+      "Brief Scope": "Financial audit services on a lump-sum basis: financial reporting framework, audit report and review of financial statements for IIM Amritsar; CA firm required."
     }
   ],
   "Project Management Unit (PMU)": [
@@ -2123,6 +2221,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderdekho.com/tender-detail/td-3dSSMijz5p",
       "Brief Scope": "Milestone-based management consultants to set up and operate an integrated urban projects implementation unit at Nagar Palika Parishad Jaspur (via mirror - verify on portal by Bid No)"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Enhancement of Madhya Pradesh Road Asset Management System (RAMS)",
+      "Tender ID / Bid No": "2026_MPRDC_543393_1",
+      "Organisation / Buyer": "Madhya Pradesh Road Development Corporation Limited",
+      "Ministry / State": "Madhya Pradesh",
+      "Published Date": "16-Oct-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "422400000",
+      "EMD": "2112000",
+      "Source Portal": "MPTenders",
+      "Source URL": "https://tenderhut.in/tender/mp_etender/2026-mprdc-543393-1",
+      "Brief Scope": "Consultancy for enhancement of the Madhya Pradesh Road Asset Management System (RAMS); via mirror - verify on portal by Tender ID"
     }
   ],
   "AI Literacy": [
@@ -2477,6 +2589,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://ibid.win/tender/gem-tender-artificial-intelligence-assistant-health-family-welfare-mysuru-3612997",
       "Brief Scope": "AI assistant subscription (3 units) for AIISH Mysuru; closing per mirror 07 Dec 2026 after extension — verify on GeM by Bid No (via mirror)"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "RFE for Empanelment of AI Service Providers for provisioning of AI services",
+      "Tender ID / Bid No": "2026_DIT_929273_1",
+      "Organisation / Buyer": "Centre for Development of Advanced Computing (C-DAC), Department of Electronics and Information Technology (DeitY)",
+      "Ministry / State": "Ministry of Electronics and Information Technology",
+      "Published Date": "07-Oct-2026",
+      "Bid Closing Date": "04-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "eProcure",
+      "Source URL": "https://tenderhut.in/tender/cppp/2026-dit-929273-1",
+      "Brief Scope": "RFE for empanelment of AI service providers for provisioning of AI services; via mirror - verify on portal by Tender ID"
     }
   ],
   "E-Governance": [
@@ -3211,6 +3337,20 @@
       "Source Portal": "BidShakti",
       "Source URL": "https://bidshakti.in/find-tenders",
       "Brief Scope": "Advanced visualisation and high-performance data analytics infrastructure; closes tomorrow; via BidShakti mirror - verify on portal by BidShakti ref BS-10678748."
+    },
+    {
+      "Category": "Data, Analytics & BI",
+      "Tender Title": "Digital data management tracking and performance analysis system",
+      "Tender ID / Bid No": "GEM/2026/B/8289955",
+      "Organisation / Buyer": "Municipal Corporation of Greater Mumbai (MCGM)",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "20-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10184294",
+      "Brief Scope": "Custom bid for services: digital data management tracking and performance analysis system for MCGM."
     }
   ],
   "Cloud Services": [
@@ -3479,6 +3619,34 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderhut.in/tender/gem/gem-2026-b-7986314",
       "Brief Scope": "Managed cloud services on Government Community Cloud for the Stamps and Registration Department, Dehradun (via mirror - verify on portal by Bid No)"
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Hiring of Cloud/dedicated server services for Digital school Health Record System for UT of DNH&DD",
+      "Tender ID / Bid No": "GEM/2026/B/8317637",
+      "Organisation / Buyer": "Department of Health and Family Welfare",
+      "Ministry / State": "Ministry of Health and Family Welfare",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10216466",
+      "Brief Scope": "Hiring of cloud / dedicated server services for the Digital School Health Record System for UT of Dadra & Nagar Haveli and Daman & Diu."
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis: Hiring of Cloud Services for a period of 5 years along with On-Site Facility Management Support services and Migration of On-Premise Virtualization Setup to Cloud Platform",
+      "Tender ID / Bid No": "GEM/2026/B/8229411",
+      "Organisation / Buyer": "GAIL (India) Limited",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas",
+      "Published Date": "02-Nov-2026",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "2460000",
+      "Source Portal": "GAIL Portal",
+      "Source URL": "https://tenderkart.in/tender/646a43db-4f84-4c47-a3b7-4a67bf9565a3",
+      "Brief Scope": "Hiring of cloud services for 5 years with on-site facility management support and migration of on-premise virtualization setup to cloud platform; closing extended to 21-Dec-2026 via 6 corrigenda (latest 02-Dec-2026). Via mirror - verify on GeM by Bid No."
     }
   ],
   "Digitization & Document Mgmt": [
@@ -3805,6 +3973,62 @@
       "Source Portal": "BPCL Portal",
       "Source URL": "https://tenderset.in/tender/01a20934-3366-710d-88fd-76e6ff625e12/manpower-outsourcing-services-fixed-remuneration-it-technical-gis-engineer-graduate",
       "Brief Scope": "Outsourcing of an IT-technical GIS Engineer (graduate) on fixed-remuneration basis for BPCL; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Manpower Outsourcing Services - Minimum wage - Highly-Skilled, Skilled, Unskilled (incl. IT-Technical)",
+      "Tender ID / Bid No": "GEM/2026/B/8294440",
+      "Organisation / Buyer": "Ministry of Micro, Small and Medium Enterprises",
+      "Ministry / State": "Ministry of Micro, Small and Medium Enterprises",
+      "Published Date": "20-Nov-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10189469",
+      "Brief Scope": "Manpower outsourcing services on minimum-wage basis: highly-skilled, skilled and unskilled roles including IT-Technical (graduate) staff."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Manpower Outsourcing Services - Minimum wage - Skilled, Semi-skilled, Unskilled (incl. IT-Technical)",
+      "Tender ID / Bid No": "GEM/2026/B/8167863",
+      "Organisation / Buyer": "Department of Military Affairs",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10043062",
+      "Brief Scope": "Manpower outsourcing services on minimum-wage basis: skilled, semi-skilled and unskilled roles including IT-Technical (ITI) staff."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Hiring of Professionals for Application Development and Maintenance - Development and related roles, Application Support, System admin/Security related roles",
+      "Tender ID / Bid No": "GEM/2026/B/8314212",
+      "Organisation / Buyer": "Ministry of Labour & Employment",
+      "Ministry / State": "Ministry of Labour and Employment",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10212434",
+      "Brief Scope": "Hiring of professionals for application development and maintenance: software developers, application and e-Office support engineers, network-cum-VC engineers (3 to <6 years experience)."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Hiring of Professionals for Application Development and Maintenance - Electronics and Communication Engineer; Computer Science Engineer",
+      "Tender ID / Bid No": "GEM/2026/B/8213834",
+      "Organisation / Buyer": "Office of DG (ECS), Defence Research and Development Organisation (DRDO) - Defence Electronics Applications Laboratory, Dehradun",
+      "Ministry / State": "Ministry of Defence / Department of Defence Research & Development",
+      "Published Date": "13-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "300000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/tender/136110a2-b253-4506-9d87-f3e94390d922",
+      "Brief Scope": "Hiring of Electronics & Communication and Computer Science engineers for application development and maintenance, Dehradun; via mirror - verify on portal by Bid No"
     }
   ],
   "Training & Capacity Building": [
@@ -4835,6 +5059,48 @@
       "Source Portal": "Odisha Tenders",
       "Source URL": "https://ocac.in/en/tender",
       "Brief Scope": "Implementation of smart classrooms for the Directorate of Higher Secondary Education (DHSE), S&ME Department; verify on enivida.odisha.gov.in by Tender No; listing URL shared by OCAC tender page — verify on enivida.odisha.gov.in by Tender No"
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Selection of Backend Partner for Supply and Installation Support of Educational Items for PM SHRI Schools of Himachal Pradesh",
+      "Tender ID / Bid No": "GEM/2026/B/8301380",
+      "Organisation / Buyer": "Ministry of Information and Broadcasting",
+      "Ministry / State": "Ministry of Information and Broadcasting",
+      "Published Date": "20-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "11000000",
+      "EMD": "220000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/tender/17f8e813-9748-4b35-b3d7-5b4a04faad95",
+      "Brief Scope": "Custom bid for services: backend partner for supply and installation support of educational items for PM SHRI Schools of Himachal Pradesh; via mirror - verify on portal by Bid No."
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "RFP for selection of service provider for design, development, customization, implementation and conduct of computer based examination, psychometric test and related activities for direct recruitment of staff in NMRC on regular basis",
+      "Tender ID / Bid No": "2026_NMRCL_1209207_1",
+      "Organisation / Buyer": "Noida Metro Rail Corporation Ltd (NMRC)",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "16-Nov-2026",
+      "Bid Closing Date": "15-Dec-2026",
+      "Estimated Value": "49200000",
+      "EMD": "492000",
+      "Source Portal": "eTender UP",
+      "Source URL": "https://tenders.infralens.in/tender/rfp-for-selection-of-service-provider-for-design-development-2026-nmrcl-1209207-1",
+      "Brief Scope": "Selection of service provider to design, develop, customise, implement and conduct computer-based examination and psychometric test for direct recruitment of 166 tentative non-executive posts in NMRC (1-year contract, QCBS 70:30); via mirror - verify on UP eProcurement portal by Tender ID 2026_NMRCL_1209207_1 (Ref No. NMRC/GM/HR/2026/009)."
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "AMC FOR LMS MOODLE PORTAL AND LIBRARY INFORMATION PORTAL",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Indira Gandhi National Forest Academy (IGNFA), Dehradun",
+      "Ministry / State": "Ministry of Environment, Forest and Climate Change",
+      "Published Date": "13-Nov-2026",
+      "Bid Closing Date": "05-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "7000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/tender/c43117e9-e343-4b41-8f22-f3017d9c8ace",
+      "Brief Scope": "AMC for LMS Moodle portal and library information portal at IGNFA; GeM bid number masked on mirror - verify on portal by title; via mirror"
     }
   ],
   "GIS & Geospatial": [
@@ -5299,6 +5565,20 @@
       "Source Portal": "Coal India Portal",
       "Source URL": "https://tenderdekho.com/tender-detail/td-3tBvpyLxkF",
       "Brief Scope": "Geophysical mapping field services for the National Geophysical Mapping Programme in Western Bihar and Eastern Uttar Pradesh, with field data collection and processing; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Custom Bid for Services - Detailed topographical survey including hydrographic survey of proposed link canal",
+      "Tender ID / Bid No": "GEM/2026/B/8269561",
+      "Organisation / Buyer": "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+      "Ministry / State": "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+      "Published Date": "12-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "18500000",
+      "EMD": "370000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderhut.in/tender/gem/gem-2026-b-8269561",
+      "Brief Scope": "Detailed topographical survey including hydrographic survey of proposed link canal, Hyderabad; via mirror - verify on portal by Bid No"
     }
   ],
   "ERP & Software Licensing": [
@@ -5903,6 +6183,62 @@
       "Source Portal": "HAL Portal",
       "Source URL": "https://tenderdekho.com/tender-detail/td-4bYjwdrSHq",
       "Brief Scope": "Procurement of one AMESIM simulation software licence for HAL, Bengaluru; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Checkpoint Firewall Subscription",
+      "Tender ID / Bid No": "GEM/2026/B/8289190",
+      "Organisation / Buyer": "Department of Public Enterprises",
+      "Ministry / State": "Not stated",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10183452",
+      "Brief Scope": "Custom bid for services: Checkpoint firewall subscription."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Next Generation Firewall Software (Q2) PAC Only",
+      "Tender ID / Bid No": "GEM/2026/B/8252988",
+      "Organisation / Buyer": "NHPC Limited, Rangit-IV Hydroelectric Project",
+      "Ministry / State": "Ministry of Power",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "Not stated",
+      "Estimated Value": "393999",
+      "EMD": "Not stated",
+      "Source Portal": "NHPC Portal",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-1DlBKoppGZ",
+      "Brief Scope": "Procurement of Next Generation Firewall Software (Q2) PAC Only for Rangit-IV H.E. Project, Sikkip, South Sikkim; EMD not required per mirror; 15-day delivery. Via mirror - verify on GeM by Bid No (published/closing dates not shown on mirror)."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Custom Bid for Services - Infoscale Software Services (RFP GeM Bid for Renewal of InfoScale Software Licenses)",
+      "Tender ID / Bid No": "GEM/2026/B/8286898",
+      "Organisation / Buyer": "Small Industries Development Bank of India (SIDBI)",
+      "Ministry / State": "Ministry of Finance",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://freetender.net/tender/custom-bid-for-services-infoscale-software-services-in-10180826",
+      "Brief Scope": "Renewal of InfoScale software licenses (RFP GeM Bid); via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Custom Bid for Services - Supply of Red Hat Enterprise Subscription Program (ESP) License for a period of three (3) years",
+      "Tender ID / Bid No": "GEM/2026/B/8326261",
+      "Organisation / Buyer": "Department of Financial Services",
+      "Ministry / State": "Ministry of Finance",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "22-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://freetender.net/tender/supply-of-red-hat-enterprise-subscription-program-esp-license-for-a-period-of-three-3-year-in-10226332",
+      "Brief Scope": "Supply of Red Hat Enterprise Subscription Program (ESP) license for 3 years; high-value bid (est. value Rs 2 Cr+ per mirror); via mirror - verify on portal by Bid No"
     }
   ]
 }
