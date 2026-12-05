@@ -1595,6 +1595,90 @@
       "Source Portal": "JK Tenders",
       "Source URL": "https://www.tendernews.com/tenders/software/jammu-kashmir.html",
       "Brief Scope": "Enterprise backup and recovery solution for a minimum of 200 virtual machines, 2 years OEM warranty and subscription support; via mirror listing - verify on jktenders.gov.in by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Work of Supply, Installation and Commissioning of SAMAST Hardware (DC & DRC) along with AMC for 2 years and AMC of existing SAMAST software for 3 years",
+      "Tender ID / Bid No": "nit no. 48/pr/bsptcl/2026",
+      "Organisation / Buyer": "Bihar State Power Transmission Company Limited (BSPTCL)",
+      "Ministry / State": "Bihar",
+      "Published Date": "16-Nov-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "₹17,40,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "Bihar eProc",
+      "Source URL": "https://tenderkart.in/authority/bihar-state-power-transmission-company-limited/active",
+      "Brief Scope": "Supply, installation and commissioning of SAMAST hardware (data centre and disaster recovery centre) with 2-year AMC, plus 3-year AMC of existing SAMAST software for the State Load Despatch Centre; via mirror (TenderKart) - verify on eproc.bihar.gov.in by NIT no."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Supply, installation, commissioning and setup of data center and core network infrastructure",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Karnataka",
+      "Published Date": "02-Dec-2026",
+      "Bid Closing Date": "29-Dec-2026",
+      "Estimated Value": "₹4,98,33,401",
+      "EMD": "Not stated",
+      "Source Portal": "KPPP",
+      "Source URL": "https://www.tendernews.com/tenders/software/karnataka.html",
+      "Brief Scope": "Supply, installation, commissioning and setup of a data centre and core network infrastructure; via mirror listing - verify on eproc.karnataka.gov.in by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Providing comprehensive annual maintenance contract (AMC) of hardware and software components installed in data centre",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Himachal Pradesh",
+      "Published Date": "30-Nov-2026",
+      "Bid Closing Date": "15-Dec-2026",
+      "Estimated Value": "₹1,50,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "HP Tenders",
+      "Source URL": "https://www.tendernews.com/tenders/software/himachal-pradesh.html",
+      "Brief Scope": "Comprehensive AMC of hardware and software components installed in a (state) data centre; via mirror listing - verify on hptenders.gov.in by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Supply and installation of hardware & OEM software at Commerce & Industries Department, Government of West Bengal",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Commerce & Industries Department, Government of West Bengal",
+      "Ministry / State": "West Bengal",
+      "Published Date": "02-Dec-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://www.tendernews.com/tenders/software/west-bengal.html",
+      "Brief Scope": "Supply and installation of hardware and OEM software at the Commerce & Industries Department, Govt. of West Bengal; via mirror listing - verify on wbtenders.gov.in by title."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Annual Maintenance Contract for Data Logger (DL), RTU, AWS, SSI Protocol Converters, COA at various stations and Server, CoA, CMU and Test room equipment in Guntur Division for a period of Two years",
+      "Tender ID / Bid No": "gnt-sg-36-011",
+      "Organisation / Buyer": "South Coast Railway, Guntur Division",
+      "Ministry / State": "Ministry of Railways / Andhra Pradesh",
+      "Published Date": "16-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "₹55.2 L",
+      "EMD": "₹1.1 L",
+      "Source Portal": "IREPS",
+      "Source URL": "https://tenderkart.in/tender/8c74f9c1-449e-43d9-8e22-a4cb241f2786",
+      "Brief Scope": "AMC of signal & telecom systems (data loggers, RTUs, AWS, SSI protocol converters, COA systems incl. software maintenance) at stations in Guntur Division, 2 years; via mirror - verify on IREPS by Tender No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "All in One Personal Computers, A3 Size Multifunction Printer (MFP)",
+      "Tender ID / Bid No": "gem/2026/b/8335025",
+      "Organisation / Buyer": "Power Grid Corporation of India Limited",
+      "Ministry / State": "Ministry of Power",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "PowerGrid Portal",
+      "Source URL": "http://freetender.net/tender/all-in-one-personal-computers-size-multifunction-printer-mfp-in-10236818",
+      "Brief Scope": "Supply of all-in-one personal computers and A3 size multifunction printers, total qty 5; via mirror - verify on GeM by Bid No"
     }
   ],
   "Security & Governance": [
@@ -1765,6 +1849,20 @@
       "Source Portal": "SAIL Portal",
       "Source URL": "http://freetender.net/tender/cctv-ip-camera-analog-camera-testr-monit-industrial-4-port-poe-switch-in-10206802",
       "Brief Scope": "Supply of CCTV IP cameras, analog camera tester/monitors and industrial 4-port PoE switches, total qty 191 (bid title on GeM: 1 KVA Line Interactive UPS Capacity). Via mirror - verify on GeM by Bid No."
+    },
+    {
+      "Category": "Security & Governance",
+      "Tender Title": "Subscription to a cloud-based mobile application for facial recognition attendance",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "West Bengal",
+      "Published Date": "28-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://www.tendernews.com/tenders/software/west-bengal.html",
+      "Brief Scope": "Subscription to a cloud-based mobile application for facial recognition attendance; via mirror listing - verify on wbtenders.gov.in by title."
     }
   ],
   "Auditing": [
@@ -2361,6 +2459,34 @@
       "Source Portal": "UPU",
       "Source URL": "https://www.ungm.org/Public/Notice/323888",
       "Brief Scope": "Single full-time consultant (Feb-Dec 2027) for trade facilitation, project management and partnerships consultancy to UPU; global tender, not India-specific; via UNGM mirror"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "RFP-117-IND-2026 - Technical Support for Circular Economy Readiness",
+      "Tender ID / Bid No": "rfp-117-ind-2026",
+      "Organisation / Buyer": "UNDP India",
+      "Ministry / State": "India",
+      "Published Date": "01-Dec-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/324277",
+      "Brief Scope": "UNDP India seeks technical support for circular economy readiness (advisory/consultancy services); proposals via UN Quantum supplier portal; found via UNGM mirror."
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "RFP-123-IND-2026 - Strategic Advisory Support to Build Utthaan Collaborative",
+      "Tender ID / Bid No": "rfp-123-ind-2026",
+      "Organisation / Buyer": "UNDP India",
+      "Ministry / State": "India",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "10-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/323819",
+      "Brief Scope": "UNDP India seeks an agency for strategic advisory support to build the Utthaan Collaborative; proposals via UN Quantum supplier portal; found via UNGM mirror."
     }
   ],
   "AI Literacy": [
@@ -2983,6 +3109,20 @@
       "Source Portal": "Punjab eProc",
       "Source URL": "https://govttenderhub.com/tender/711267-rfp-for-selection-of-implementing-agency-for-supply-and-maintenance",
       "Brief Scope": "Supply and maintenance of ePoS kits under the ongoing FPS automation project plus software to implement Aadhaar-enabled Public Distribution System across Punjab; bid submission closes 05-Dec-2026 6pm; via mirror - verify on eproc.punjab.gov.in by Tender ID."
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "Work on the software available in Kota Municipal Corporation for receiving lease amounts, helpline-related matters, and all other accounting and e-governance related tasks",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Kota Municipal Corporation",
+      "Ministry / State": "Rajasthan",
+      "Published Date": "03-Dec-2026",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "₹72,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "Rajasthan eProc",
+      "Source URL": "https://www.tendernews.com/tenders/software/rajasthan.html",
+      "Brief Scope": "Work on Kota Municipal Corporation software for lease-amount collection, helpline matters, accounting and e-governance tasks; via mirror listing - verify on eproc.rajasthan.gov.in by title."
     }
   ],
   "Website Building": [
@@ -3577,6 +3717,20 @@
       "Source Portal": "MahaTenders",
       "Source URL": "https://www.maharashtra-tenders.co.in/latest/cloud-services-tenders/",
       "Brief Scope": "Turnkey SAP S/4HANA migration, cybersecure cloud hosting, managed services and application maintenance for 5 years. Large-SI scale. Via mirror; verify on mahatenders.gov.in by RFx no."
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "RFP for Renewal of Existing Cloud Infrastructure (Red Hat) Licenses, Platform Upgrade and Migration at OSDC",
+      "Tender ID / Bid No": "ocac-negp-infra-0034-2026-26075",
+      "Organisation / Buyer": "Odisha Computer Application Centre (OCAC)",
+      "Ministry / State": "Odisha",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "29-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Odisha Tenders",
+      "Source URL": "https://ocac.in/en/tender",
+      "Brief Scope": "Renewal of existing cloud infrastructure (Red Hat) licences, platform upgrade and migration at the Odisha State Data Centre (OSDC); listed on the OCAC tenders page - verify on enivida.odisha.gov.in by Tender No."
     }
   ],
   "Digitization & Document Mgmt": [
@@ -3621,6 +3775,20 @@
       "Source Portal": "BHEL Portal",
       "Source URL": "https://tenderdekho.com/tender-detail/td-2jV0ngl64N",
       "Brief Scope": "Scanning & digitisation of 28,00,000 A4/legal pages (300 dpi) with indexing and secure digital storage, Kanchipuram/Chengalpattu, Tamil Nadu; 50% quantity/duration flex; via mirror — closing date not published in public summary, verify on GeM by Bid No"
+    },
+    {
+      "Category": "Digitization & Document Mgmt",
+      "Tender Title": "Digitization/scanning/metadata entry and for record room management system (RMS) of document in record room",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Karnataka",
+      "Published Date": "03-Dec-2026",
+      "Bid Closing Date": "15-Dec-2026",
+      "Estimated Value": "₹24,90,000",
+      "EMD": "Not stated",
+      "Source Portal": "KPPP",
+      "Source URL": "https://www.tendernews.com/tenders/software/karnataka.html",
+      "Brief Scope": "Digitization, scanning and metadata entry of documents plus a record room management system (RMS); via mirror listing - verify on eproc.karnataka.gov.in by title."
     }
   ],
   "IT Manpower & Staffing": [
@@ -3917,6 +4085,20 @@
       "Source Portal": "Rajasthan eProc",
       "Source URL": "https://risl.rajasthan.gov.in/Tenders",
       "Brief Scope": "Hiring of OEM Oracle resources for the Jan Aadhaar and e-Mitra project. Final RFP after pre-bid; verify on RISL tenders page."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Manpower Outsourcing Services - Minimum wage - Highly-Skilled; DEGREE/DIPLOMA ENGINEERING CERTIFIED minimum 05 years experience on PC, Printer, Network Hardware, Microsoft Windows and Server Hardware maintenance; IT-Technical",
+      "Tender ID / Bid No": "gem/2026/b/8233528",
+      "Organisation / Buyer": "Power Grid Corporation of India Limited, Lucknow",
+      "Ministry / State": "Ministry of Power / Uttar Pradesh",
+      "Published Date": "12-Nov-2026",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "₹27.6 L",
+      "EMD": "₹55,000",
+      "Source Portal": "PowerGrid Portal",
+      "Source URL": "https://tenderkart.in/tender/afbdfec9-91fd-4431-b000-a4ed2cb0782a",
+      "Brief Scope": "Outsourcing of IT-technical manpower (IT Engineer, 3 nos) with 5+ years experience on PC/printer/network hardware, Windows and server hardware maintenance; via mirror - verify on GeM by Bid No"
     }
   ],
   "Training & Capacity Building": [
@@ -4609,6 +4791,34 @@
       "Source Portal": "JK Tenders",
       "Source URL": "https://www.tendernews.com/tenders/software/jammu-kashmir.html",
       "Brief Scope": "Enterprise privileged access management (PAM) solution for 20 users including 1-year OEM subscription support; via mirror listing - verify on jktenders.gov.in by title."
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Procurement and deployment of MDDrone forensic analysis software",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Kerala",
+      "Published Date": "27-Nov-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "₹20,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "Kerala eTenders",
+      "Source URL": "https://www.tendernews.com/tenders/software/kerala.html",
+      "Brief Scope": "MDDrone forensic analysis software for drone data extraction and analysis; via mirror listing - verify on etenders.kerala.gov.in by title."
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Supply of Cyber Security Audit during FAT and every year during AMS",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Bharat Heavy Electricals Limited, Huzur",
+      "Ministry / State": "Madhya Pradesh",
+      "Published Date": "04-Dec-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BHEL Portal",
+      "Source URL": "https://www.firsttender.com/tenders-detail-261204437720.html",
+      "Brief Scope": "Cyber security audit during factory acceptance testing and every year during annual maintenance support; via mirror (FirstTender ref 261204437720) - verify on GeM/BHEL portal by title"
     }
   ],
   "Health IT & Education IT": [
@@ -5327,6 +5537,20 @@
       "Source Portal": "eTender UP",
       "Source URL": "https://tenders.infralens.in/tender/satellite-and-gis-based-crop-monitoring-at-khasra-plot-2026-updas-1210854-1",
       "Brief Scope": "Satellite and GIS based crop monitoring at khasra (plot) level across Uttar Pradesh, 3 seasons, incl. satellite data procurement, climate/carbon datasets and source-code handover; pre-bid 03-Dec-2026; via mirror - verify on etender.up.nic.in by Tender ID."
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Supply, commissioning and after sale support of licensed software Pix4Dmatic (3 years licence)",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Uttarakhand",
+      "Published Date": "28-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Uttarakhand eProc",
+      "Source URL": "https://www.tendernews.com/tenders/software/uttarakhand.html",
+      "Brief Scope": "Licensed Pix4Dmatic photogrammetry/mapping software with 3-year licence, commissioning and after-sale support; via mirror listing - verify on ukeprocurement.gov.in by title."
     }
   ],
   "ERP & Software Licensing": [
@@ -6015,6 +6239,76 @@
       "Source Portal": "Defence eProc",
       "Source URL": "https://www.tendersontime.com/india/details/custom-bid-services-solid-cam-software-qty-1-9175933/",
       "Brief Scope": "SolidCAM software, qty 1 (CPV 72200000 software programming and consultancy services), DRDO Pune. Via mirror - verify on defproc.gov.in by title."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Development of integration extension in Microsoft Dynamics 365 Finance and Operations for integration management with Salesforce and HRMS",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Rajasthan",
+      "Published Date": "26-Nov-2026",
+      "Bid Closing Date": "17-Dec-2026",
+      "Estimated Value": "₹21,24,000",
+      "EMD": "Not stated",
+      "Source Portal": "Rajasthan eProc",
+      "Source URL": "https://www.tendernews.com/tenders/software/rajasthan.html",
+      "Brief Scope": "Integration extension in Microsoft Dynamics 365 Finance and Operations for integration management with Salesforce and HRMS; via mirror listing - verify on eproc.rajasthan.gov.in by title."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Selection of service provider for development and maintenance of integrated material management, vehicle maintenance and fuel management software",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Karnataka",
+      "Published Date": "02-Dec-2026",
+      "Bid Closing Date": "08-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "KPPP",
+      "Source URL": "https://www.tendernews.com/tenders/software/karnataka.html",
+      "Brief Scope": "Development and maintenance of integrated material management, vehicle maintenance and fuel management software; via mirror listing - verify on eproc.karnataka.gov.in by title."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Renewal of server virtualization software licenses (512 core) with 03 years support",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Not stated",
+      "Ministry / State": "Jharkhand",
+      "Published Date": "28-Nov-2026",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Jharkhand Tenders",
+      "Source URL": "https://www.tendernews.com/tenders/software/jharkhand.html",
+      "Brief Scope": "Renewal of server virtualization software licences (512 core) with 3 years support; via mirror listing - verify on jharkhandtenders.gov.in by title."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "TFMS Software of Make: Emerson - Software Upgradation & Installation and Commissioning",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Indian Oil Corporation Limited - Digboi Refinery",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas / Assam",
+      "Published Date": "27-Nov-2026",
+      "Bid Closing Date": "07-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "IOCL Portal",
+      "Source URL": "https://ibid.win/tender/gem-tender-tfms-software-make-emerson-corporation-limited-oil-assam-4086968",
+      "Brief Scope": "TFMS software (Emerson make), qty 2, with upgradation, installation and commissioning at IOCL Digboi Refinery; GeM bid, ePBG 5% for 20 months; via mirror - verify on GeM by title"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Supply of Primtech Software for Engg Drawings",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Power Grid Corporation of India Limited, Gurugram",
+      "Ministry / State": "Ministry of Power / Haryana",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "11-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "PowerGrid Portal",
+      "Source URL": "https://www.haryana-tenders.co.in/tenders-detail/2612054107720/",
+      "Brief Scope": "Supply of Primtech software for engineering drawings; via mirror (Haryana Tenders ref 2612054107720) - verify on GeM by title"
     }
   ]
 }
