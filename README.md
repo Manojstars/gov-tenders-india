@@ -1,6 +1,6 @@
-# Gov Tenders India — IT, PMU, AI & E-Governance
+# Tender Portal — Live Government Tenders
 
-422 government tenders scraped 30 Nov 2026 from eProcure (eprocure.gov.in) and GeM (gem.gov.in), across 10 categories:
+422 live government tenders from GeM, eProcure (CPPP), state e-procurement portals, Defence eProc, IREPS and PSU portals, across 20 categories:
 - IT & IT Infrastructure (110)
 - Security & Governance (12)
 - Auditing (11)
@@ -26,8 +26,11 @@
 GitHub Pages: https://manojstars.github.io/gov-tenders-india/
 
 ## Files
-- `index.html` — searchable website (all data embedded)
-- `data.json` — full tender data
+- `index.html` — the Tender Portal website (search, filters, light/dark themes)
+- `data.json` — full tender data, loaded by the site
 - `categories/*.csv` — one CSV per category (same data as the Excel sheets)
 
-Always verify a tender on the official portal using its Tender ID / Bid No before bidding. 'Not stated' = not published in source.
+## Premium
+Premium (tender alerts, watchlist, deadline reminders, lakehouse & data-platform watch) is planned and marked "Coming soon" on the site. Browsing and all filters are free.
+
+Always verify a tender on the official portal using its Tender ID / Bid No before bidding. 'Not stated' = not published in source. eProcure links are tokenised and may expire — the Bid No is the durable key.
