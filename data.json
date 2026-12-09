@@ -1483,6 +1483,90 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderimpulse.com/government-tenders/india/custom-bid-for-services-it-services-16817579",
       "Brief Scope": "Custom Bid for Services — IT services: consulting, software development, Internet and support, custom software development; verify on GeM by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Annual Maintenance Service - Data Center Assets - AMC of Sophos Firewall for Three Years Support",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Military Affairs (HQ IDS)",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "17-Nov-2026",
+      "Bid Closing Date": "09-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹20,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://ibid.win/tender/gem-tender-annual-maintenance-service-data-center-military-affairs-3863257",
+      "Brief Scope": "3-year AMC of Sophos firewall for HQ IDS data centre assets; OEM-authorised service provider; EMD Rs 20,000 - small-bidder friendly (via mirror - verify on GeM by title, bid number not disclosed on mirror)"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "EOI Invitation for Selection of an Implementation Partner for SITC and O&M of Integrated Smart Surveillance System",
+      "Tender ID / Bid No": "2026_KSEDC_888293_1",
+      "Organisation / Buyer": "Kerala State Electronics Development Corporation Ltd (KSEDC)",
+      "Ministry / State": "Kerala",
+      "Published Date": "12 Nov 2026",
+      "Bid Closing Date": "09 Dec 2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Kerala eTenders",
+      "Source URL": "https://govttenderhub.com/tender/686012-eoi-invitiation-for-selection-of-an-implementation-partner-for-sitc",
+      "Brief Scope": "EOI for selection of an implementation partner for supply, installation, testing, commissioning and O&M of an integrated smart surveillance system. Tender fee Rs 200 + Rs 295 processing. Via mirror - verify on Kerala eProcurement by Tender ID."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Procurement, Installation, Testing, Commissioning and Operation & Maintenance of CCTV Surveillance Cameras and IoT based Public Address Systems at 2,500 GVPs Sweeping Points Hotspots within GHMC limits",
+      "Tender ID / Bid No": "2026_GREATERH_751272_1",
+      "Organisation / Buyer": "Greater Hyderabad Municipal Corporation (GHMC) - Additional Commissioner (IT)",
+      "Ministry / State": "Telangana",
+      "Published Date": "28 Nov 2026",
+      "Bid Closing Date": "09 Dec 2026",
+      "Estimated Value": "₹50,00,000",
+      "EMD": "₹1,00,000",
+      "Source Portal": "Telangana eProc",
+      "Source URL": "https://tenders.infralens.in/tender/procurement-installation-testing-commissioning-and-operation-maintenan-751272",
+      "Brief Scope": "CCTV surveillance cameras and IoT-based public address systems at 2,500 garbage vulnerable points (GVP) sweeping points/hotspots within GHMC limits, including O&M. 2nd recall. Via mirror - verify on Telangana eProcurement by Tender ID."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Procurement of Desktop Computers to Andhra University",
+      "Tender ID / Bid No": "1010561",
+      "Organisation / Buyer": "Andhra University - Engineer Office",
+      "Ministry / State": "Andhra Pradesh",
+      "Published Date": "23 Nov 2026",
+      "Bid Closing Date": "14 Dec 2026",
+      "Estimated Value": "₹3,90,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "AP eProc",
+      "Source URL": "https://govttenderhub.com/tender/810384-procurement-of-desktop-computers-to-andhra-university",
+      "Brief Scope": "Supply of desktop computers to Andhra University (Ref: AU/AUCC/Comp Proc/2026-27/4R). Via mirror - verify on AP eProcurement by Tender ID."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Selection of Internet Service Provider (ISP) for Supply, Installation, Testing, Commissioning, Operation and Maintenance of MPLS Connectivity and Internet Leased Line (ILL) Services",
+      "Tender ID / Bid No": "MahaIT/TC500/001/103",
+      "Organisation / Buyer": "Maharashtra Information Technology Corporation Ltd (MahaIT), Mumbai",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "27 Nov 2026",
+      "Bid Closing Date": "15 Dec 2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹1,00,000",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/selection-internet-service-provider-isp-supply-installation-testing-commissioning-operation-and-main-920880f/",
+      "Brief Scope": "ISP for MPLS connectivity and internet leased line services for MahaIT, Mumbai; pre-bid meeting 03 Dec 2026; bid validity 180 days. Via mirror - verify on MahaTenders by reference no."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Design, manufacture, supply, installation, commissioning and training of Desktop Simulator consoles with CGI visual databases for South Eastern Railway",
+      "Tender ID / Bid No": "29265039",
+      "Organisation / Buyer": "South Eastern Railway",
+      "Ministry / State": "Ministry of Railways",
+      "Published Date": "05 Oct 2026",
+      "Bid Closing Date": "28 Dec 2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹50,00,000",
+      "Source Portal": "IREPS",
+      "Source URL": "https://www.skillcouncils.com/tender-details.php?jid=2809",
+      "Brief Scope": "Desktop simulator consoles with geographical-specific CGI visual databases (200 km yard environment), commissioning, testing and training, 2-year warranty plus 13-year CAMC; restricted to Class-I local suppliers. Via mirror — verify on IREPS by Tender No. 29265039."
     }
   ],
   "Security & Governance": [
@@ -2589,6 +2673,34 @@
       "Source Portal": "NLC Portal",
       "Source URL": "https://www.tendersontime.com/india/details/subscription-ai-based-tender-evaluation-and-contract-drafting-software-period-6-months-925d817/",
       "Brief Scope": "AI-based tender evaluation and contract drafting software subscription, 6 months; RE-ISSUE of the 27-Nov-2026 listing (TOT 153149228, closes 07-Dec-2026) with extended closing 06-Jan-2027; NLC tender number not visible on mirror — verify on NLC portal by title"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "RFP for Selection of a Sovereign AI Company for Design, Development, Deployment and Operation of an AI-based End-to-End Pilgrim Lifecycle Engagement Platform for Haj Operations",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Haj Committee of India",
+      "Ministry / State": "Not stated",
+      "Published Date": "03-Dec-2026",
+      "Bid Closing Date": "28-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹10,00,000",
+      "Source Portal": "Not stated",
+      "Source URL": "https://www.tendersontime.com/india/details/selection-sovereign-ai-company-design-development-deployment-and-operation-ai-bas-qty-1-924cad1/",
+      "Brief Scope": "RFP to select a sovereign AI company to design, develop, deploy and operate an AI-based end-to-end pilgrim lifecycle engagement platform for Haj operations; EMD Rs 10 lakh (portal unconfirmed - listed on TendersOnTime; Haj Committee has used both GeM and eProcure - verify on portal by title)"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Supply and installation of Digital Sign Language Information System for railway stations",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Northern Railway",
+      "Ministry / State": "Not stated",
+      "Published Date": "02 Dec 2026",
+      "Bid Closing Date": "23 Dec 2026",
+      "Estimated Value": "₹38,29,302.96",
+      "EMD": "₹76,600",
+      "Source Portal": "IREPS",
+      "Source URL": "https://www.tendersontime.com/india/details/supply-and-installation-digital-sign-language-information-system-railway-stations-92360c2/",
+      "Brief Scope": "Supply and installation of AI-enabled Digital Sign Language Information System — AI avatar converting NTES audio announcements into Indian Sign Language with simultaneous Hindi/English text — at railway stations in Jammu. Via mirror — verify on IREPS by tender title."
     }
   ],
   "E-Governance": [
@@ -2885,6 +2997,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://tenderkart.in/tender/e6292187-9a48-49a7-bd93-1b0e8d5056fb",
       "Brief Scope": "Design, develop, implement, host and support a mobile app (Android + iOS) and web dashboard integrated with the Nivesh Sarathi portal for survey and assessment of industries and industrial infrastructure in UP, with operational training and one year of support; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "E-Governance",
+      "Tender Title": "Selection of a System Integrator for Design, Development, Implementation, Integration, Operation and Maintenance of the AI-Enabled Enhancement and Verification of Existing College Affiliation Portal",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Higher Education Department - Commissioner of Higher Education, Andhra Pradesh, Mangalagiri",
+      "Ministry / State": "Not stated",
+      "Published Date": "01 Dec 2026",
+      "Bid Closing Date": "29 Dec 2026",
+      "Estimated Value": "₹1,85,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "AP eProc",
+      "Source URL": "http://govttenderhub.com/tender/895639-selection-of-a-system-integrator-for-design-development",
+      "Brief Scope": "System integrator for AI-enabled enhancement and verification of the existing college affiliation portal (design, development, implementation, integration, operation and maintenance). Via mirror - Tender ID not stated on mirror; verify on AP eProcurement."
     }
   ],
   "Website Building": [
@@ -3861,6 +3987,20 @@
       "Source Portal": "Bihar eProc",
       "Source URL": "https://tender.zoltwic.com/t/d5603799-f26b-48a9-9c4b-c3505110ea10",
       "Brief Scope": "Consultant to support BSEDC in selecting a manpower agency for staffing and payroll management; via mirror - verify on eproc.bihar.gov.in by NIT No."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Provision of Technical Manpower Support for Operation of Video Conference and other IT systems newly installed for VVIP office setup at PWD Maidan Tent, Red Road, Kolkata",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Office of the Executive Engineer, Public Works Department, West Bengal",
+      "Ministry / State": "Not stated",
+      "Published Date": "04 Dec 2026",
+      "Bid Closing Date": "14 Dec 2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/provision-technical-manpower-support-operation-videoconference-and-other-it-systems-newly-installe-925c3e6/",
+      "Brief Scope": "Technical manpower support for operation of video conference and other IT systems at VVIP office setup, PWD Maidan Tent, Red Road, Kolkata (Job No: KIT/OW/223 of 26-27). Via mirror - verify on WBTenders by job no."
     }
   ],
   "Training & Capacity Building": [
@@ -3989,6 +4129,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://bidplus.gem.gov.in/showbidDocument/10193319",
       "Brief Scope": "Professional training services (offline), quantity 450; refer RFP for details; verify on GeM by Bid No"
+    },
+    {
+      "Category": "Training & Capacity Building",
+      "Tender Title": "Professional Training Services (Version 2) - online; SANS Courses",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Military Affairs (HQ IDS)",
+      "Ministry / State": "Not stated",
+      "Published Date": "07-Dec-2026",
+      "Bid Closing Date": "14-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹7,00,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://ibid.win/tender/gem-tender-professional-training-services-version-2-military-affairs-4285485",
+      "Brief Scope": "Online professional training - SANS courses for Department of Military Affairs; EMD Rs 7 lakh (via mirror - verify on GeM by title, bid number not disclosed on mirror)"
     }
   ],
   "Smart City & Digital Transformation": [
@@ -5159,6 +5313,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://minaions.com/tender/arcgis-pro-advanced-6af7fffe0872a690ceb35ca6",
       "Brief Scope": "ArcGIS Pro Advanced licences for the Department of Higher Education, West Bengal; via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Hiring of GIS Implementation Agency for Survey, Software Development and Master Planning related activities - Procurement of High-Definition Satellite Imagery of Entire India for Use in Government Projects",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Electronics and Information Technology (Bisag-N, Gandhinagar)",
+      "Ministry / State": "Not stated",
+      "Published Date": "27-Nov-2026",
+      "Bid Closing Date": "16-Dec-2026",
+      "Estimated Value": "₹10,50,00,000",
+      "EMD": "₹21,00,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://ibid.win/tender/gem-tender-hiring-gis-implementation-agency-survey-electronics-information-4082550",
+      "Brief Scope": "GIS implementation agency for procurement of high-definition satellite imagery of entire India for use in government projects; EMD Rs 21 lakh - large-bidder scale (via mirror - verify on GeM by title, bid number not disclosed on mirror)"
     }
   ],
   "ERP & Software Licensing": [
@@ -5945,6 +6113,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.tendersontime.com/india/details/consolidated-demand-supply-software-subscription-and-support-red-hat-products-per-schedule-requireme-91b8279/",
       "Brief Scope": "Supply of software subscription and support of Red Hat products as per schedule of requirement, New Delhi; via mirror — verify on GeM by title"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Virtual Reactor Software Package for PVT Based Bulk Growth of SiC Single Crystal, Qty: 1",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Defence Research and Development Organisation (DRDO)",
+      "Ministry / State": "Not stated",
+      "Published Date": "05 Dec 2026",
+      "Bid Closing Date": "19 Dec 2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Defence eProc",
+      "Source URL": "https://www.tendersontime.com/india/details/virtual-reactor-software-package-pvt-based-bulk-growth-sic-single-crystal-qty-1-925ef1b/",
+      "Brief Scope": "Supply of Virtual Reactor software package for PVT-based bulk growth of SiC single crystal. Via mirror — verify on defproc/GeM by tender title."
     }
   ]
 }

@@ -1,26 +1,26 @@
 # Tender Portal — Live Government Tenders
 
-422 live government tenders from GeM, eProcure (CPPP), state e-procurement portals, Defence eProc, IREPS and PSU portals, across 20 categories:
-- IT & IT Infrastructure (106)
+435 live government tenders from GeM, eProcure (CPPP), state e-procurement portals, Defence eProc, IREPS and PSU portals, across 20 categories:
+- IT & IT Infrastructure (112)
 - Security & Governance (9)
 - Auditing (10)
 - Project Management Unit (PMU) (11)
 - Program Management Unit (5)
 - Program Management Consulting (19)
 - AI Literacy (3)
-- AI Enabling (21)
-- E-Governance (21)
+- AI Enabling (23)
+- E-Governance (22)
 - Website Building (19)
 - Data, Analytics & BI (8)
 - Cloud Services (17)
 - Digitization & Document Mgmt (7)
-- IT Manpower & Staffing (18)
-- Training & Capacity Building (9)
+- IT Manpower & Staffing (19)
+- Training & Capacity Building (10)
 - Smart City & Digital Transformation (15)
 - Cybersecurity - VAPT & SOC (23)
 - Health IT & Education IT (21)
-- GIS & Geospatial (24)
-- ERP & Software Licensing (56)
+- GIS & Geospatial (25)
+- ERP & Software Licensing (57)
 
 ## Live site
 GitHub Pages: https://manojstars.github.io/gov-tenders-india/
