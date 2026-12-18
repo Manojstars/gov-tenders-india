@@ -1861,6 +1861,62 @@
       "Source Portal": "eTender UP",
       "Source URL": "https://www.tendersontime.com/india/details/empanelment-companiesfirms-start-up-company-solution-design-development-application-software-webs-92ec77d/",
       "Brief Scope": "Empanelment of start-up companies/firms for IT services, software/website development, data processing and digitization, 730 days; via mirror"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "All in One Personal Computers (Q2), Quantity 84",
+      "Tender ID / Bid No": "GEM/2026/B/8382516",
+      "Organisation / Buyer": "High Court of Himachal Pradesh, Shimla",
+      "Ministry / State": "Law and Justice Department / Himachal Pradesh",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "29-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated (EMD required per mirror)",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-4LSfEcNKmx",
+      "Brief Scope": "84 all-in-one PCs (Intel Core Ultra 5/7, 16-64GB RAM, 512GB+ SSD, 3yr+ warranty), delivery Shimla; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Rate Contract for Supply, Installation and Commissioning of ICT Equipments to Government Departments / Corporations / Autonomous bodies, etc.",
+      "Tender ID / Bid No": "2026_ITG_34227_1",
+      "Organisation / Buyer": "Info Tech Corporation of Goa Limited (ITG), IT Division",
+      "Ministry / State": "Goa",
+      "Published Date": "15-Dec-2026",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "₹5,00,000",
+      "Source Portal": "Goa eProc",
+      "Source URL": "https://minaions.com/tender/rate-contract-for-supply-installation-and-commissioning-of-ict-equipments-to-government-de-6b218150f5c8b75e5200554f",
+      "Brief Scope": "Rate contract for ICT equipment supply/installation/commissioning for Goa govt departments/corporations/autonomous bodies; Ref ITG/1287/ProEdu/Printer/3529; via mirror - verify on Goa eProc by Tender ID"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Procurement of CISCO make switches for C and I for NTPC North Karanpura",
+      "Tender ID / Bid No": "NTPC/USSC-CPG3/9900338913",
+      "Organisation / Buyer": "NTPC Limited (North Karanpura)",
+      "Ministry / State": "Ministry of Power",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "NTPC Portal",
+      "Source URL": "https://eprocurentpc.nic.in/",
+      "Brief Scope": "Cisco make network switches for C&I at NTPC North Karanpura; listed in Latest Tenders on official NTPC eProcurement portal (closing 21-Dec-2026 04:00 PM, opening 22-Dec-2026) - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis (centralized weighbridge management system with SAP integration)",
+      "Tender ID / Bid No": "GEM/2026/B/8372853",
+      "Organisation / Buyer": "HPCL Rajasthan Refinery Limited",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas / Rajasthan",
+      "Published Date": "09-Dec-2026",
+      "Bid Closing Date": "19-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "HPCL Portal",
+      "Source URL": "https://bidhelp.co/tender/rajasthan/ministry-of-petroleum-and-natural-gas/hiring-of-agency-for-it-projects-milestone-basis-1966846",
+      "Brief Scope": "Integration of nine Rice Lake weighbridges with centralized weighbridge system, SAP-to-weighbridge data retrieval and SAP posting via POST APIs, centralized database, software/hardware supply and commissioning; via mirror (GeM bid) - verify on portal by Bid No"
     }
   ],
   "Security & Governance": [
@@ -2637,6 +2693,20 @@
       "Source Portal": "Odisha Tenders",
       "Source URL": "https://tenders.infralens.in/tender/selection-of-consulting-firm-for-setting-up-project-management-2026-orulb-146919-1",
       "Brief Scope": "PMU at SWM Cell for sanitation initiatives, 36-month consultancy; Ref 68669/BMC/2026-27; corrigendum extended closing to 29-Dec-2026. Via mirror — verify on Odisha Tenders by Tender ID."
+    },
+    {
+      "Category": "Project Management Unit (PMU)",
+      "Tender Title": "Engagement of one consulting agency for Setting up of District Project Management Unit (DPMU) at South 24 Parganas and North 24 Parganas under Jal Jeevan Mission",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Public Health Engineering Department, Govt of West Bengal",
+      "Ministry / State": "West Bengal",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "02-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹5,27,351",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/engagement-one-consulting-agency-setting-district-project-management-unit-dpmu-south-24-parganas-no-92acee2/",
+      "Brief Scope": "Consulting agency to set up DPMU at South and North 24 Parganas under Jal Jeevan Mission, 913 days; via mirror - verify on WBTenders by title"
     }
   ],
   "Program Management Unit": [
@@ -3019,6 +3089,62 @@
       "Source Portal": "PNB Portal",
       "Source URL": "https://pnb.bank.in/Tender.aspx/NTBPL.html",
       "Brief Scope": "Consultant onboarding for strengthening risk appetite, capital deployment alignment and risk culture survey; listed on PNB official tender page, verify documents on PNB eTendering system."
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants (Brahmaputra Board)",
+      "Tender ID / Bid No": "GEM/2026/B/8323145",
+      "Organisation / Buyer": "Brahmaputra Board, Ministry of Water Resources, River Development and Ganga Rejuvenation",
+      "Ministry / State": "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+      "Published Date": "30-Nov-2026",
+      "Bid Closing Date": "28-Dec-2026",
+      "Estimated Value": "83200000",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderimpulse.com/government-tenders/india/hiring-of-consultants-milestone-deliverable-based-technology-consultants-as-per-16904811",
+      "Brief Scope": "Milestone/deliverable-based technology consultants as per RFP/GeM ATC, ~4-year engagement, QCBS 50:50 per mirror; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Hiring of Consultants - Milestone/Deliverable Based - APC Implementation, RTO-APC integration, hardware supply and AMC (Visakhapatnam Refinery)",
+      "Tender ID / Bid No": "GEM/2026/B/8371835",
+      "Organisation / Buyer": "Hindustan Petroleum Corporation Limited (HPCL), Visakh Refinery",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas / Andhra Pradesh",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "22-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "HPCL Portal",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-3AIaOmWcHw",
+      "Brief Scope": "Advanced Process Control (APC) implementation services, hardware for APC/RTO, RTO-APC integration, post-warranty software cost and AMC Year-1/Year-2 at HPCL Visakh Refinery; via mirror (GeM bid) - verify on portal by Bid No"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Hiring of Consultants - Milestone/Deliverable Based - Functional Consultants; Energy (Oil, Gas, Power, Renewables)",
+      "Tender ID / Bid No": "GEM/2026/B/8309333",
+      "Organisation / Buyer": "Bharat Petroleum Corporation Ltd (BPCL)",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas / Maharashtra",
+      "Published Date": "23-Nov-2026",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BPCL Portal",
+      "Source URL": "https://minaions.com/tender/hiring-of-consultants-milestone-deliverable-based-functional-consultants-energy-oil-gas-po-6b043954f1bd3af2e5cd20fa",
+      "Brief Scope": "Functional consultants for energy (oil, gas, power, renewables), hybrid as per scope of work; via mirror (GeM bid) - verify on portal by Bid No"
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "EOI - Empanelment of Agencies for Evaluations Research Studies and Small-Scale Learning Studies",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Room to Read India Trust",
+      "Ministry / State": "Not stated",
+      "Published Date": "17-Dec-2026",
+      "Bid Closing Date": "10-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "NGOBOX",
+      "Source URL": "https://ngobox.org/full_rfp_eoi_EOI---Empanelment-of-Agencies-for-Evaluations-Research-Studies-and-Small-Scale-Learning-Studies-_19964",
+      "Brief Scope": "EOI to empanel research, evaluation and field-implementation agencies (individual consultants not eligible as lead) for evaluations, research studies and small-scale learning studies on Room to Read India's education programmes across its 12 partner states; capabilities assessed across data collection, data analysis and report writing, with study-specific financial proposals sought from empanelled agencies later and no guarantee of assignments. Clarification call 30-Dec-2026; submit one consolidated organisational application by email to Procurement.India@roomtoread.org by 10-Jan-2027, 11:59 PM IST. Via mirror (NGOBOX)."
     }
   ],
   "AI Literacy": [
@@ -3105,6 +3231,20 @@
       "Source Portal": "MahaTenders",
       "Source URL": "https://www.tendersontime.com/india/details/for-providing-computer-and-ai-training-womengirls-need-city-ulhasnagar-92ec60c/",
       "Brief Scope": "Computer and AI training for women/girls in Ulhasnagar. Via mirror — verify on portal by Bid No."
+    },
+    {
+      "Category": "AI Literacy",
+      "Tender Title": "AI Awareness and AI Tools Training Programmes 2026-27 (Nashik)",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Tribal Development Department, Government of Maharashtra (POITDP Nashik)",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "22-Dec-2026",
+      "Estimated Value": "8000000",
+      "EMD": "200000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.skillcouncils.com/tender-details.php?jid=2868",
+      "Brief Scope": "AI awareness and practical AI-tools training (GenAI, prompt engineering, ChatGPT/Gemini/Copilot/Claude/Canva), ~32 batches x 50 students, Nashik; via mirror - verify on GeM by title/buyer (Bid No not stated on mirror)"
     }
   ],
   "AI Enabling": [
@@ -3387,6 +3527,48 @@
       "Source Portal": "eTender UP",
       "Source URL": "https://www.tendersontime.com/india/details/rfp-selection-implementation-agency-design-development-and-implementation-ai-enabled-subsidy-manage-92e6c54/",
       "Brief Scope": "Design, development and implementation of AI-enabled subsidy management and disbursement system, Lucknow. Via mirror — verify on portal by Bid No."
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Artificial Intelligence, Machine Learning, and Deep Learning as a Service - Development, O&M, Integration",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Odisha Primary Education Programme Authority (OPEPA), Bhubaneswar / School and Mass Education Department, Odisha",
+      "Ministry / State": "Odisha",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "04-Jan-2027",
+      "Estimated Value": "53300000 (up to, per mirror)",
+      "EMD": "1600000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tendersontime.com/india/details/artificial-intelligence-machine-learning-and-deep-learning-service-development-om-integ-qty-92b0794/",
+      "Brief Scope": "AI/ML/deep-learning as a service - development, O&M and integration for Odisha primary education; via mirror - verify on GeM by title/buyer (Bid No not stated on mirror)"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Empanelment of Agencies for Design, Development, Customization, Implementation and Maintenance of Private Artificial Intelligence (AI) and Machine Learning (ML)-Based Solutions for GIPL and its Clients",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Guj Info Petro Limited (GIPL)",
+      "Ministry / State": "Gujarat",
+      "Published Date": "16-Dec-2026",
+      "Bid Closing Date": "07-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹1,00,000",
+      "Source Portal": "nProcure",
+      "Source URL": "https://www.tendersontime.com/india/details/empanelment-agencies-design-development-customization-implementation-and-maintenance-private-arti-92eb2a9/",
+      "Brief Scope": "Empanelment for private AI/ML solutions design, development, customization, implementation and maintenance for GIPL and clients, Gandhinagar; via mirror - verify on nProcure by title"
+    },
+    {
+      "Category": "AI Enabling",
+      "Tender Title": "Design, Development and Implementation of Cloud-Based AI/ML Advanced Load Forecasting (title truncated on mirror)",
+      "Tender ID / Bid No": "2026_UPCLC_102869_2",
+      "Organisation / Buyer": "SE-UPCL Corporate (Contract and Procurement), Uttarakhand Power Corporation Ltd",
+      "Ministry / State": "Uttarakhand",
+      "Published Date": "18-Dec-2026",
+      "Bid Closing Date": "24-Dec-2026",
+      "Estimated Value": "₹27,33,77,982",
+      "EMD": "₹54,68,000",
+      "Source Portal": "Uttarakhand eProc",
+      "Source URL": "https://tendersmagnet.com/tender/nic-uk-2026-upclc-102869-2/design-development-and-implementation-of-cloud-based-ai-ml-advanced-load-forecas",
+      "Brief Scope": "Cloud-based AI/ML advanced load forecasting system, 1095 days; Ref CCP-II/22/2026-2027; published 18-Dec-2026 afternoon; via mirror - verify on Uttarakhand eProc by Tender ID"
     }
   ],
   "E-Governance": [
@@ -4219,6 +4401,48 @@
       "Source Portal": "eProcure",
       "Source URL": "http://tenderos.si/tenders/fb9d7d93-0436-4e8e-b3b3-db3edaf2d7ca",
       "Brief Scope": "Mechanism to retrieve and enrich research information for IIT Kharagpur's DISCO Portal; published on CPPP ePublishing 17-Dec-2026; via mirror — verify on portal by title/buyer."
+    },
+    {
+      "Category": "Data, Analytics & BI",
+      "Tender Title": "Business Intelligence and Data Analysis Software (V3) (Q2), Quantity 84",
+      "Tender ID / Bid No": "GEM/2026/B/8288594",
+      "Organisation / Buyer": "THDC India Limited, Rishikesh",
+      "Ministry / State": "Ministry of Power",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "25-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated (EMD required per mirror)",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-2GtsnDxNmF",
+      "Brief Scope": "BI and data analysis software (V3), qty 84, public cloud/SaaS, per-user licensing, delivery Dehradun/Rishikesh; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "Data, Analytics & BI",
+      "Tender Title": "Design, Engineering, Supply, Installation, Configuration, Integration, Testing, Commissioning and Five-Year Comprehensive Support and Maintenance of Centralised Real Time Performance Monitoring, Digital Operations Analytics and Asset Management System (CRPM-AMS) covering RTPS, BTPS and YTPS (5,020 MW), including establishment of a Centralised Remote Performance Monitoring and Diagnostic Centre at KPCL Head Office, Bengaluru",
+      "Tender ID / Bid No": "KPCL/2026-27/PS/WORK_INDENT5201",
+      "Organisation / Buyer": "Karnataka Power Corporation Limited (KPCL)",
+      "Ministry / State": "Karnataka",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "16-Jan-2027",
+      "Estimated Value": "₹135 Cr",
+      "EMD": "₹1,40,00,000",
+      "Source Portal": "KPPP",
+      "Source URL": "https://tenderlelo.com/tender/ep-9400350162/",
+      "Brief Scope": "Centralised real-time performance monitoring, digital operations analytics and asset management system for RTPS/BTPS/YTPS with remote monitoring/diagnostic centre at KPCL Bengaluru; via mirror - verify on KPPP by Tender ID"
+    },
+    {
+      "Category": "Data, Analytics & BI",
+      "Tender Title": "Hiring of Agency for IT Projects- Milestone basis: Supply, Installation and Maintenance of Exadata X11M Database and Storage Servers",
+      "Tender ID / Bid No": "GEM/2026/B/8287233",
+      "Organisation / Buyer": "Bank of Baroda, IT Department, BKC Mumbai",
+      "Ministry / State": "Ministry of Finance / Maharashtra",
+      "Published Date": "18-Nov-2026",
+      "Bid Closing Date": "19-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "20000000",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/tender/6f79c524-b109-40c9-a37d-151abc449c14",
+      "Brief Scope": "LAKEHOUSE-ADJACENT (database platform, not lakehouse): Exadata X11M database and storage servers supply/installation/maintenance; EMD Rs 2 Cr - large-SI scale; via mirror - verify on GeM by Bid No"
     }
   ],
   "Cloud Services": [
@@ -4599,6 +4823,20 @@
       "Source Portal": "Bank of Baroda Portal",
       "Source URL": "https://www.maharashtra-tenders.co.in/livetenders/?tcf=appointment",
       "Brief Scope": "Selection of Google Cloud Premium Reseller partner for GCP subscription procurement, billing management, technical support and compliance governance, Mumbai; via mirror - verify on GeM/Bank of Baroda portal by title."
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Selection of a Managed Services Provider (MSP) or Cloud Services Provider (CSP) for Software and Data Storage at the Drawing Office, Planning Network Department of the BEST Undertaking",
+      "Tender ID / Bid No": "2026_BEST_1362372_1",
+      "Organisation / Buyer": "BEST Undertaking",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "14-Dec-2026",
+      "Bid Closing Date": "04-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹2,39,000",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderimpulse.co.in/tenders/selection-of-a-managed-services-provider-msp-or-cloud-services-provider-csp-for-17260264",
+      "Brief Scope": "MSP/CSP for software and data storage at BEST Drawing Office, Planning Network Department; Ref DMM(G)/02/82396/707/2026-27/A; via mirror - verify on MahaTenders by Tender ID"
     }
   ],
   "Digitization & Document Mgmt": [
@@ -5685,6 +5923,20 @@
       "Source Portal": "nProcure",
       "Source URL": "https://tenders.infralens.in/tender/amc-egov-2026-27-02-328248",
       "Brief Scope": "MSI for intelligent traffic management, ATCS and electronic enforcement system, 10 years; corrigendum extended closing; via mirror"
+    },
+    {
+      "Category": "Smart City & Digital Transformation",
+      "Tender Title": "Selection of System Integrator for Operation and Maintenance for 02 Years and Technology Upgrade of Existing ICCC and Data Centre for Satna Smart City Development Limited",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Satna Smart City Development Limited",
+      "Ministry / State": "Madhya Pradesh",
+      "Published Date": "12-Dec-2026",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "₹9,96,20,557",
+      "EMD": "₹10,00,000",
+      "Source Portal": "MPTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/selection-system-integrator-operation-and-maintenance-02-years-and-technology-upgrade-existing-iccc-92b9dbe/",
+      "Brief Scope": "System integrator for 2-year O&M and technology upgrade of Satna ICCC and Data Centre; via mirror - verify on MPTenders by title"
     }
   ],
   "Cybersecurity - VAPT & SOC": [
@@ -7161,6 +7413,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://indiatendersregister.com/tender/tamil-nadu/arcgis-enterprise-cross-upgradation-to-advanced-and-upgrade-of-pro-plus-advanced-T07E2FB55F3F1",
       "Brief Scope": "ArcGIS Enterprise upgrade to Advanced, Pro Plus Advanced upgrade with 3-year AMC; no EMD per mirror; via mirror"
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Hiring of GIS Implementation Agency for Survey, Software Development and Master Planning - CORS Enabled DGPS Survey of Defence Land, Bhopal Circle",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Defence Estates Office, Bhopal Circle (DG of Defence Estates)",
+      "Ministry / State": "Ministry of Defence",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "400000",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderkart.in/authority/dg-of-defence-estate/active",
+      "Brief Scope": "GIS implementation agency: CORS-enabled DGPS survey of defence land/pockets under Defence Estates Office Bhopal Circle, 60 working days; via mirror listing - verify on GeM by title/buyer (Bid No not stated on mirror)"
     }
   ],
   "ERP & Software Licensing": [
@@ -7835,6 +8101,34 @@
       "Source Portal": "BHEL Portal",
       "Source URL": "https://tenderimpulse.com/government-tenders/india/amc-of-one-license-of-rohr2-software-17177484",
       "Brief Scope": "Annual maintenance contract for one ROHR2 software licence, BHEL Haridwar; via mirror - verify on BHEL portal by tender notice no."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Hiring of Consultancy Services - Percentage Based - Technology Consultants; ERP Expert",
+      "Tender ID / Bid No": "GEM/2026/B/8367708",
+      "Organisation / Buyer": "Department of Higher Education",
+      "Ministry / State": "Ministry of Education",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "28-Dec-2026",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "http://freetender.net/tender/hiring-of-consultancy-services-percentage-based-technology-consultants-in-10274297",
+      "Brief Scope": "Percentage-based technology consultancy hiring for ERP Expert, hybrid; via mirror - verify on GeM by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Custom Bid for Services - Renewal and Procurement of Microsoft Enterprise Agreement EA Licenses with Managed Support Services for Three Years",
+      "Tender ID / Bid No": "GEM/2026/B/8312811",
+      "Organisation / Buyer": "Mumbai Metro Rail Corporation Limited",
+      "Ministry / State": "Ministry of Housing and Urban Affairs",
+      "Published Date": "Not stated",
+      "Bid Closing Date": "21-Dec-2026",
+      "Estimated Value": "14600000 (up to, per mirror)",
+      "EMD": "437400",
+      "Source Portal": "GeM",
+      "Source URL": "https://tenderdekho.com/tender-detail/td-1XlvA9o8D7",
+      "Brief Scope": "Renewal/procurement of Microsoft EA licences with managed support services, 3 years, Mumbai; via mirror - verify on GeM by Bid No"
     }
   ]
 }
