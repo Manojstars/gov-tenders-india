@@ -31,6 +31,6 @@ GitHub Pages: https://manojstars.github.io/gov-tenders-india/
 - `categories/*.csv` — one CSV per category (same data as the Excel sheets)
 
 ## Premium
-Premium (tender alerts, watchlist, deadline reminders, lakehouse & data-platform watch) is planned and marked "Coming soon" on the site. Browsing and all filters are free.
+Premium (tender alerts, watchlist, deadline reminders, lakehouse & data-platform watch) is planned and marked "Coming soon" on the site. Browsing, all filters and Excel/CSV export (all fields) are free.
 
 Always verify a tender on the official portal using its Tender ID / Bid No before bidding. 'Not stated' = not published in source. eProcure links are tokenised and may expire — the Bid No is the durable key.

@@ -132,6 +132,10 @@ html[data-theme="dark"] .pill.active{color:oklch(.17 .02 200)}
 .pill span{opacity:.7;font-weight:500;font-size:12px;margin-left:2px}
 .count{font-weight:600;margin:var(--sp-3) 0 var(--sp-4);color:var(--muted);font-size:14px}
 .count b{color:var(--text)}
+.export-row{display:flex;gap:var(--sp-2);flex-wrap:wrap;align-items:center;margin:0 0 var(--sp-4)}
+.export-row .btn{cursor:pointer;font:inherit}
+.export-row .btn[disabled]{opacity:.55;cursor:not-allowed}
+.export-note{font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -296,6 +300,16 @@ footer p{max-width:62ch;margin:var(--sp-1) 0}
 <main class="wrap">
   <div class="pills" id="pills" role="tablist" aria-label="Categories"></div>
   <p class="count" id="count" aria-live="polite"></p>
+  <div class="export-row" aria-label="Export tenders">
+    <button class="btn primary small" id="exportAll" type="button" disabled>
+      <svg class="ic" viewBox="0 0 24 24" style="width:15px;height:15px"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      <span id="exportAllLabel">Export all to Excel</span></button>
+    <button class="btn ghost small" id="exportFiltered" type="button" disabled>
+      <svg class="ic" viewBox="0 0 24 24" style="width:15px;height:15px"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      <span id="exportFilteredLabel">Export filtered to Excel</span></button>
+    <button class="btn quiet small" id="exportCsv" type="button" disabled>Export filtered CSV</button>
+    <span class="export-note" id="exportNote" aria-live="polite">Full data: every field, one row per tender (.xlsx).</span>
+  </div>
 
   <div id="loading" aria-hidden="true">
     <div class="skel"><div class="bar w30"></div><div class="bar w80"></div><div class="bar w55"></div></div>
@@ -396,7 +410,7 @@ footer p{max-width:62ch;margin:var(--sp-1) 0}
 
 <script>
 "use strict";
-let DATA={}, curCat='All';
+let DATA={}, curCat='All', currentRows=[];
 const $=id=>document.getElementById(id);
 const pills=$('pills'),list=$('list'),q=$('q'),portal=$('portal'),sortSel=$('sort'),count=$('count'),
 regionSel=$('region'),closingSel=$('closing'),dfrom=$('dfrom'),dto=$('dto'),
@@ -460,7 +474,9 @@ function render(){
   let now=new Date();now.setHours(0,0,0,0);let fromT=dfrom.value?Date.parse(dfrom.value):null,toT=dto.value?Date.parse(dto.value)+86399999:null;
   if(closingSel.value||fromT!==null||toT!==null){rows=rows.filter(r=>{let t=Date.parse(r['Bid Closing Date']);if(isNaN(t))return false;if(closingSel.value==='closed')return t<now.getTime();if(closingSel.value==='open')return t>=now.getTime();if(closingSel.value)return t>=now.getTime()&&t<=now.getTime()+parseInt(closingSel.value)*86400000;return true;});if(fromT!==null)rows=rows.filter(r=>Date.parse(r['Bid Closing Date'])>=fromT);if(toT!==null)rows=rows.filter(r=>Date.parse(r['Bid Closing Date'])<=toT);}
   rows.sort((a,b)=>sortSel.value==='title'?a['Tender Title'].localeCompare(b['Tender Title']):sortSel.value==='published'?parseD(b['Published Date'])-parseD(a['Published Date']):parseD(a['Bid Closing Date'])-parseD(b['Bid Closing Date']));
+  currentRows=rows;
   count.innerHTML=`<b>${rows.length}</b> tender${rows.length===1?'':'s'} shown`;
+  updateExportButtons();
   emptyEl.hidden=rows.length!==0;
   list.innerHTML=rows.map(r=>card(r,now)).join('');
 }
@@ -469,6 +485,139 @@ function updateStats(){
   const soon=allRows().filter(r=>{const t=Date.parse(r['Bid Closing Date']);return !isNaN(t)&&t>=now.getTime()&&t<=now.getTime()+7*86400000;}).length;
   $('statSoon').textContent=soon;
 }
+
+
+/* ---------- Excel / CSV export (all fields, client-side .xlsx) ---------- */
+function updateExportButtons(){
+  const all=allRows().length, n=currentRows.length;
+  const ea=$('exportAll'),ef=$('exportFiltered'),ec=$('exportCsv');
+  if(!ea)return;
+  ea.disabled=!all; ef.disabled=!n; ec.disabled=!n;
+  $('exportAllLabel').textContent=`Export all ${all} tenders to Excel`;
+  $('exportFilteredLabel').textContent=`Export filtered ${n} to Excel`;
+}
+function sortRows(rows){
+  return [...rows].sort((a,b)=>sortSel.value==='title'?a['Tender Title'].localeCompare(b['Tender Title']):sortSel.value==='published'?parseD(b['Published Date'])-parseD(a['Published Date']):parseD(a['Bid Closing Date'])-parseD(b['Bid Closing Date']));
+}
+function parseMoney(v){
+  if(v==null)return null; const s=String(v).replace(/,/g,'').trim();
+  if(!s||/not stated|nil|n\/a/i.test(s))return null;
+  const m=s.match(/(\d+(?:\.\d+)?)\s*(crore|cr\.?|lakh|lac|lacs|thousand|k)?/i);
+  if(!m)return null; let n=parseFloat(m[1]); const u=(m[2]||'').toLowerCase();
+  if(u.startsWith('cr'))n*=1e7; else if(u.startsWith('la'))n*=1e5; else if(u==='thousand'||u==='k')n*=1e3;
+  return Math.round(n);
+}
+function exportColumns(rows){
+  const preferred=['Category','Tender Title','Tender ID / Bid No','Organisation / Buyer','Ministry / State','Published Date','Bid Closing Date','Estimated Value','EMD','Source Portal','Source URL','Brief Scope'];
+  const seen=new Set(preferred), extra=[];
+  rows.forEach(r=>Object.keys(r).forEach(k=>{if(!seen.has(k)){seen.add(k);extra.push(k);}}));
+  const cols=[{h:'S.No',w:7,get:(r,i)=>i+1}];
+  preferred.concat(extra).forEach(k=>{
+    cols.push({h:k,w:{'Tender Title':52,'Brief Scope':60,'Source URL':46,'Organisation / Buyer':34,'Ministry / State':28,'Tender ID / Bid No':24,'Category':24}[k]||18,
+      get:r=>r[k]==null?'':r[k], date:/Date$/.test(k), link:k==='Source URL', wrap:(k==='Tender Title'||k==='Brief Scope')});
+    if(k==='Ministry / State')cols.push({h:'Region',w:20,get:r=>regionOf(r)});
+    if(k==='Bid Closing Date')cols.push({h:'Days to Close',w:14,get:r=>{const t=Date.parse(r[k]);if(isNaN(t))return '';const now=new Date();now.setHours(0,0,0,0);return Math.ceil((t-now.getTime())/86400000);}});
+    if(k==='Estimated Value')cols.push({h:'Estimated Value (₹ numeric)',w:20,money:true,get:r=>parseMoney(r[k])});
+    if(k==='EMD')cols.push({h:'EMD (₹ numeric)',w:18,money:true,get:r=>parseMoney(r[k])});
+  });
+  return cols;
+}
+function xesc(s){return String(s==null?'':s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function colName(i){let s='';i++;while(i>0){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=Math.floor((i-1)/26);}return s;}
+function excelSerial(v){const t=Date.parse(v);if(isNaN(t))return null;const d=new Date(t);return (Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(1899,11,30))/86400000;}
+function sheetXml(rows,cols){
+  const head=cols.map((c,i)=>`<c r="${colName(i)}1" s="1" t="inlineStr"><is><t xml:space="preserve">${xesc(c.h)}</t></is></c>`).join('');
+  let body=`<row r="1" ht="30" customHeight="1">${head}</row>`;
+  rows.forEach((r,ri)=>{
+    let cells='';
+    cols.forEach((c,ci)=>{
+      const ref=colName(ci)+(ri+2); let v=c.get(r,ri);
+      if(v==null||v==='')return;
+      if(c.date){const ser=excelSerial(v);if(ser!==null){cells+=`<c r="${ref}" s="2"><v>${ser}</v></c>`;return;}}
+      if(typeof v==='number'){cells+=`<c r="${ref}"${c.money?' s="3"':''}><v>${v}</v></c>`;return;}
+      const st=c.link?' s="5"':(c.wrap?' s="4"':'');
+      cells+=`<c r="${ref}"${st} t="inlineStr"><is><t xml:space="preserve">${xesc(v)}</t></is></c>`;
+    });
+    body+=`<row r="${ri+2}">${cells}</row>`;
+  });
+  const colXml=cols.map((c,i)=>`<col min="${i+1}" max="${i+1}" width="${c.w}" customWidth="1"/>`).join('');
+  const last=colName(cols.length-1)+(rows.length+1);
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="A2" sqref="A2"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="15"/><cols>${colXml}</cols><sheetData>${body}</sheetData><autoFilter ref="A1:${last}"/></worksheet>`;
+}
+function aboutXml(meta,cols){
+  const rows=[['Tender Portal export',''],['Exported',meta.when],['Scope',meta.scope],['Tenders',meta.count],['Filters',meta.filters],['Source','https://manojstars.github.io/gov-tenders-india/ (data.json)'],['Note','Every field from the portal data is included. Derived columns: Region, Days to Close, numeric ₹ values parsed from the stated text (original text kept alongside). Verify on the official portal by Tender ID / Bid No before bidding.'],['Columns',cols.map(c=>c.h).join(' | ')]];
+  const body=rows.map((r,i)=>`<row r="${i+1}"><c r="A${i+1}" s="1" t="inlineStr"><is><t xml:space="preserve">${xesc(r[0])}</t></is></c><c r="B${i+1}" s="4" t="inlineStr"><is><t xml:space="preserve">${xesc(r[1])}</t></is></c></row>`).join('');
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols><col min="1" max="1" width="18" customWidth="1"/><col min="2" max="2" width="110" customWidth="1"/></cols><sheetData>${body}</sheetData></worksheet>`;
+}
+const CRC_TABLE=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
+function crc32(bytes){let c=0xFFFFFFFF;for(let i=0;i<bytes.length;i++)c=CRC_TABLE[(c^bytes[i])&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+function zipStore(files){
+  const enc=new TextEncoder();let offset=0;const chunks=[],central=[];
+  files.forEach(f=>{
+    const name=enc.encode(f.name),data=typeof f.data==='string'?enc.encode(f.data):f.data,crc=crc32(data);
+    const local=new DataView(new ArrayBuffer(30));
+    local.setUint32(0,0x04034b50,true);local.setUint16(4,20,true);local.setUint16(6,0x0800,true);
+    local.setUint32(14,crc,true);local.setUint32(18,data.length,true);local.setUint32(22,data.length,true);local.setUint16(26,name.length,true);
+    chunks.push(new Uint8Array(local.buffer),name,data);
+    const cen=new DataView(new ArrayBuffer(46));
+    cen.setUint32(0,0x02014b50,true);cen.setUint16(4,20,true);cen.setUint16(6,20,true);cen.setUint16(8,0x0800,true);
+    cen.setUint32(16,crc,true);cen.setUint32(20,data.length,true);cen.setUint32(24,data.length,true);cen.setUint16(28,name.length,true);cen.setUint32(42,offset,true);
+    central.push(new Uint8Array(cen.buffer),name);
+    offset+=30+name.length+data.length;
+  });
+  const cenSize=central.reduce((a,c)=>a+c.length,0);
+  const end=new DataView(new ArrayBuffer(22));
+  end.setUint32(0,0x06054b50,true);end.setUint16(8,files.length,true);end.setUint16(10,files.length,true);
+  end.setUint32(12,cenSize,true);end.setUint32(16,offset,true);
+  return new Blob([...chunks,...central,new Uint8Array(end.buffer)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function buildXlsx(rows,meta){
+  const cols=exportColumns(rows);
+  const styles=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="164" formatCode="dd-mmm-yyyy"/></numFmts><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><u/><sz val="11"/><color rgb="FF0563C1"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0F766E"/><bgColor rgb="FF0F766E"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="6"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="3" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+  return zipStore([
+    {name:'[Content_Types].xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/worksheets/sheet2.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
+    {name:'_rels/.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
+    {name:'xl/workbook.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Tenders" sheetId="1" r:id="rId1"/><sheet name="About" sheetId="2" r:id="rId2"/></sheets></workbook>`},
+    {name:'xl/_rels/workbook.xml.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`},
+    {name:'xl/styles.xml',data:styles},
+    {name:'xl/worksheets/sheet1.xml',data:sheetXml(rows,cols)},
+    {name:'xl/worksheets/sheet2.xml',data:aboutXml(meta,cols)}
+  ]);
+}
+function filterSummary(){
+  const parts=[`Category: ${curCat}`];
+  if(q.value)parts.push(`Search: ${q.value}`); if(portal.value)parts.push(`Portal: ${portal.value}`);
+  if(regionSel.value)parts.push(`Region: ${regionSel.value}`); if(closingSel.value)parts.push(`Closing: ${closingSel.options[closingSel.selectedIndex].text}`);
+  if(dfrom.value)parts.push(`Closes from: ${dfrom.value}`); if(dto.value)parts.push(`Closes to: ${dto.value}`);
+  parts.push(`Sort: ${sortSel.options[sortSel.selectedIndex].text}`);
+  return parts.join('; ');
+}
+function downloadBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},4000);}
+function todayStr(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function doExport(scope,format){
+  const rows=scope==='all'?sortRows(allRows()):currentRows;
+  if(!rows.length)return;
+  const btns=[$('exportAll'),$('exportFiltered'),$('exportCsv')];btns.forEach(b=>b.disabled=true);
+  $('exportNote').textContent=`Preparing ${rows.length} tenders…`;
+  setTimeout(()=>{
+    try{
+      const name=`tenders-${scope}-${todayStr()}.${format}`;
+      if(format==='xlsx'){
+        downloadBlob(buildXlsx(rows,{when:new Date().toLocaleString('en-IN'),scope,count:rows.length,filters:scope==='all'?'None (all tenders)':filterSummary()}),name);
+      }else{
+        const cols=exportColumns(rows);
+        const cell=v=>{v=v==null?'':String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
+        const csv='\uFEFF'+[cols.map(c=>cell(c.h)).join(',')].concat(rows.map((r,i)=>cols.map(c=>cell(c.get(r,i))).join(','))).join('\r\n');
+        downloadBlob(new Blob([csv],{type:'text/csv;charset=utf-8'}),name);
+      }
+      $('exportNote').textContent=`Downloaded ${rows.length} tenders (${format.toUpperCase()}, all fields).`;
+    }catch(e){$('exportNote').textContent='Export failed in this browser — try CSV or another browser.';}
+    updateExportButtons();
+  },30);
+}
+$('exportAll').addEventListener('click',()=>doExport('all','xlsx'));
+$('exportFiltered').addEventListener('click',()=>doExport('filtered','xlsx'));
+$('exportCsv').addEventListener('click',()=>doExport('filtered','csv'));
 
 /* ---------- data loading with states ---------- */
 function loadData(){
