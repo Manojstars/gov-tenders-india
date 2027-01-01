@@ -1903,6 +1903,76 @@
       "Source Portal": "TNTenders",
       "Source URL": "https://www.tracktender.com/tender/provision-of-cctv-lan-and-intercom-arrangements-for-the-construction-839933/",
       "Brief Scope": "CCTV, LAN and intercom arrangements for new Medical Device Testing Lab building at King Institute Campus, Guindy, Chennai; mirror listed 31-Dec-2026 (portal Tender ID hidden behind mirror login). via mirror; verify on TNTenders by title/buyer."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Compute Server",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Banaras Hindu University",
+      "Ministry / State": "Uttar Pradesh",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "22-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹60,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/compute-server-855423/",
+      "Brief Scope": "Compute server, Varanasi; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Custom Bid for Services - MRPL Tender No 3300012945 for INTERNET LEASED LINE 11 10MBPS",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Mangalore Refinery & Petrochemicals Limited",
+      "Ministry / State": "Karnataka",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "15-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/custom-bid-for-services-mrpl-tender-no-3300012945-service-coe-1022584-855084/",
+      "Brief Scope": "Internet leased line 10 Mbps, 12 quarters incl GST, Mangalore; MRPL tender no 3300012945, GeM bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "PROCUREMENT OF ADDITIONAL ITEMS FOR IT INFRASTRUCTURE WORKS AT HEAD OFFICE AND PROJECTS",
+      "Tender ID / Bid No": "2026_NMDC_860750_1",
+      "Organisation / Buyer": "NMDC Limited, Head Office Contracts",
+      "Ministry / State": "Ministry of Steel",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "14-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "eProcure",
+      "Source URL": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct&sp=S3YXn4IwJaML%2BZRq9omAw6tS0Fec7wUuNy1YFXyqSerE%3D",
+      "Brief Scope": "Additional items for IT infrastructure works at head office and projects; ref HO Works Contracts ERP 2026 344; verify on eProcure by Tender ID"
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Establishment of Service Contract for the Supply, Delivery, Installation and Commissioning of LAN & UPS Power - UNHCR Khartoum Office",
+      "Tender ID / Bid No": "RFP-HCR-PZU-2026-07",
+      "Organisation / Buyer": "UNHCR Khartoum Office",
+      "Ministry / State": "Sudan",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "20-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/326852",
+      "Brief Scope": "RFP for establishment of a service contract for supply, delivery, installation and commissioning of LAN and UPS power at UNHCR Khartoum Office, Sudan; detailed scope in RFP documents on UNGM notice (not stated on public notice summary). Deadline 20-Jan-2027 23:59 GMT+2. Via mirror (UNGM)."
+    },
+    {
+      "Category": "IT & IT Infrastructure",
+      "Tender Title": "Custom Bid for Services - Procurement of LAN equipment for SAIL Scope",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Steel Authority of India Limited (SAIL), Corporate Office, Delhi",
+      "Ministry / State": "Ministry of Steel / Delhi",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "20-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹5,00,000",
+      "Source Portal": "SAIL Portal",
+      "Source URL": "https://www.tracktender.com/tender/custom-bid-for-services-procurement-of-lan-equipment-for-sail-scope-837054/",
+      "Brief Scope": "Procurement of LAN equipment for SAIL (Corporate Office, Delhi); via mirror (mirror lists GeM as portal) - verify on portal by buyer/title, bid no hidden on mirror."
     }
   ],
   "Security & Governance": [
@@ -2495,6 +2565,34 @@
       "Source Portal": "eProcure",
       "Source URL": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct&sp=S3YXn4IwJaML",
       "Brief Scope": "Onboarding bidder for information and cyber security audits; ref CO-ERM-IT-CSD/2026-2027/ICS; value/EMD per mirror snippet, verify on eProcure by Tender ID (listing URL)."
+    },
+    {
+      "Category": "Auditing",
+      "Tender Title": "Financial Audit Services - Internal Audit; Audit Firm",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Airports Authority Of India",
+      "Ministry / State": "Assam",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/financial-audit-services-internal-audit-audit-firm-854429/",
+      "Brief Scope": "Internal audit by audit firm, Assam; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Auditing",
+      "Tender Title": "Financial Audit Services - Audit report; CA Firm",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Health Department Andaman & Nicobar",
+      "Ministry / State": "Andaman and Nicobar Islands",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "13-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/financial-audit-services-audit-report-ca-firm-853993/",
+      "Brief Scope": "Financial audit report by CA firm, Sri Vijaya Puram; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
     }
   ],
   "Project Management Unit (PMU)": [
@@ -3537,6 +3635,20 @@
       "Source Portal": "MPTenders",
       "Source URL": "https://www.tracktender.com/tender/t-964-mpphscl-request-for-bid-rfp-for-selection-of-transaction-846756/",
       "Brief Scope": "RFP for selection of Transaction Advisor for MPPHSCL, ref T-964/MPPHSCL dated 31-12-2026; mirror listed 31-Dec-2026 (portal Tender ID hidden behind mirror login). via mirror; verify on MPTenders by title/buyer."
+    },
+    {
+      "Category": "Program Management Consulting",
+      "Tender Title": "Providing Project Management Consultancy services for the Engineering Procurement and Construction (EPC) contract for Providing irrigation water facility and filling various Tanks of Khadir region of Bhachau Taluka",
+      "Tender ID / Bid No": "381666",
+      "Organisation / Buyer": "Narmada Water Resources, Gujarat",
+      "Ministry / State": "Gujarat",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "13-Jan-2027",
+      "Estimated Value": "₹2,04,41,850",
+      "EMD": "Not stated",
+      "Source Portal": "nProcure",
+      "Source URL": "https://tenderimpulse.co.in/tenders/providing-project-management-consultancy-services-for-the-engineering-procuremen-17739716",
+      "Brief Scope": "PMC services for EPC irrigation/tank-filling project in Khadir region, Bhachau Taluka, incl. 10-year O&M; notice 13/2026-27. via mirror; verify on nProcure by Tender ID 381666."
     }
   ],
   "AI Literacy": [
@@ -5635,6 +5747,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.tracktender.com/tender/custom-bid-for-services-hiring-of-managed-service-provider-msp-for-844062/",
       "Brief Scope": "MSP for cloud services via MeitY-empanelled CSPs; bid no hidden on mirror, listed 31-Dec-2026 - verify on GeM by buyer/title."
+    },
+    {
+      "Category": "Cloud Services",
+      "Tender Title": "Engagement of a qualified service provider for hosting the existing web-based application software and its Oracle database in both the Primary Data Centre (DC) and Disaster Recovery (DR) environment",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "WEBEL Technology Limited (WTL)",
+      "Ministry / State": "West Bengal",
+      "Published Date": "23-Dec-2026",
+      "Bid Closing Date": "06-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹60,000",
+      "Source Portal": "WBTenders",
+      "Source URL": "https://www.tendersontime.com/india/details/engagement-qualified-service-provider-hosting-existing-web-based-application-software-and-its-oracle-9347426/",
+      "Brief Scope": "Hosting existing web-based application and Oracle database in Primary Data Centre and Disaster Recovery environment for WEBEL Technology Ltd, Kolkata. via mirror; verify on WBTenders by title/buyer."
     }
   ],
   "Digitization & Document Mgmt": [
@@ -5875,6 +6001,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.tendersontime.com/india/details/implementation-document-management-system-dms-and-service-digitalization-physical-recor-qty-1-936f57a/",
       "Brief Scope": "DMS implementation + digitalization of physical records; portal not confirmed on mirror (Qty:1 suggests GeM custom bid, unproven) — verify by title/buyer; via mirror."
+    },
+    {
+      "Category": "Digitization & Document Mgmt",
+      "Tender Title": "RFP for Empanelment of Agencies for Scanning, Digitisation, Metadata Indexing and Uploading of Physical Records into e-Office for Departments of Government of Maharashtra",
+      "Tender ID / Bid No": "2026_ITD_1362068_1",
+      "Organisation / Buyer": "Maharashtra Information Technology Corporation Ltd",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "11-Dec-2026",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "₹50,00,000",
+      "EMD": "₹2,00,000",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderimpulse.co.in/tenders/rfp-for-empanelment-of-agencies-for-scanning-digitisation-metadata-indexing-and-17255781",
+      "Brief Scope": "Empanelment of agencies for scanning, digitisation, metadata indexing and uploading physical records into e-Office for Maharashtra government departments; ref MahaIT/TC500/001/104. via mirror; note some mirrors still show original 31-Dec-2026 closing, updated mirror shows 11-Jan-2027 — verify extension on MahaTenders by Tender ID."
     }
   ],
   "IT Manpower & Staffing": [
@@ -6325,6 +6465,20 @@
       "Source Portal": "nProcure",
       "Source URL": "https://www.tracktender.com/tender/outsourcing-the-services-of-meter-reading-through-gprs-based-mobile-820939/",
       "Brief Scope": "Outsourced meter-reading service using GPRS mobile devices, Android mobile application and web-based software for on-spot bill generation/printing/delivery, with manpower and devices; mirror listed 30-Dec-2026 (portal Tender ID hidden behind mirror login). via mirror; verify on nProcure by title/buyer."
+    },
+    {
+      "Category": "IT Manpower & Staffing",
+      "Tender Title": "Manpower Outsourcing Services - Fixed Remuneration - IT- Technical; Young Professional; Degree/ PG in Engineering (Electronics & Communications/ CS/ IT)",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Director General Telecom Hq",
+      "Ministry / State": "Rajasthan",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹93,732",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/manpower-outsourcing-services-fixed-remuneration-it-technical-young-854844/",
+      "Brief Scope": "IT-technical Young Professional manpower, Jaipur; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
     }
   ],
   "Training & Capacity Building": [
@@ -6649,6 +6803,48 @@
       "Source Portal": "GeM",
       "Source URL": "https://tender.noteskart.com/tender/vocational-training-service-offline-4-buyers-location-tender-gujarat-7e0f4b57bbf9",
       "Brief Scope": "Offline vocational training service; GeM reverse auction, parent bid GEM/2026/B/8404616; via mirror - verify on GeM by Bid No."
+    },
+    {
+      "Category": "Training & Capacity Building",
+      "Tender Title": "Professional Training Services (Version 2) - offline; SPECIALIST CYBER SECURITY TRAINING COURSES",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "HQIDS",
+      "Ministry / State": "Delhi",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "12-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹2,00,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/professional-training-services-version-2-offline-specialist-cyber-854954/",
+      "Brief Scope": "Offline specialist cyber security training, New Delhi; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Training & Capacity Building",
+      "Tender Title": "Call for External Collaborator – National Learning Specialist on Care Economy to develop self-paced digital learning content for caregiving skills in Nepal",
+      "Tender ID / Bid No": "rfx_15857_ROAP",
+      "Organisation / Buyer": "International Labour Office (ILO)",
+      "Ministry / State": "Nepal",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "07-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/326867",
+      "Brief Scope": "ILO call for individual External Collaborator to develop ten bilingual (Nepali/English) self-paced digital learning modules on care work aligned with NCDEP standards: content planning, module development with scenarios/job aids, learning assessments/question banks, platform-ready delivery and piloting, capacity building for platform administrators. Deadline 07-Jan-2027 12:45 GMT+1; submit via ILO e-sourcing platform linked from UNGM notice. Via mirror (UNGM)."
+    },
+    {
+      "Category": "Training & Capacity Building",
+      "Tender Title": "Custom Bid for Services - Training and certification of internal auditors and lead auditors for ISO 14001:2026 and ISO 45001:2018 at HEEP, BHEL, Haridwar",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Bharat Heavy Electricals Limited (BHEL), HEEP Haridwar",
+      "Ministry / State": "Ministry of Heavy Industries / Uttarakhand",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "BHEL Portal",
+      "Source URL": "https://www.tracktender.com/tender/custom-bid-for-services-training-and-certification-of-internal-836720/",
+      "Brief Scope": "Training and certification of internal/lead auditors for ISO 14001:2026 and ISO 45001:2018 at BHEL HEEP Haridwar; via mirror (mirror lists GeM as portal) - verify on portal by buyer/title, bid no hidden on mirror."
     }
   ],
   "Smart City & Digital Transformation": [
@@ -7549,6 +7745,90 @@
       "Source Portal": "GeM",
       "Source URL": "https://www.tracktender.com/tender/cyber-security-audit-website-application-security-audit-836400/",
       "Brief Scope": "Website/application security audit; bid no hidden on mirror, listed 31-Dec-2026 - verify on GeM by buyer/title."
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Web Application Security Testing and Analysis Tool",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "National Forensic Sciences University",
+      "Ministry / State": "Gujarat",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "22-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹1,80,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/web-application-security-testing-and-analysis-tool-854247/",
+      "Brief Scope": "Web application security testing and analysis tool; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Digital Investigation Platform for Forensic Data Extraction and Analysis",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "National Forensic Sciences University",
+      "Ministry / State": "Gujarat",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "22-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹1,80,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/digital-investigation-platform-for-forensic-data-extraction-and-855456/",
+      "Brief Scope": "Digital investigation platform, Gandhinagar (distinct from NFSU Goa eProcure tender already tracked); bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Comprehensive Academic Lab for Mobile Forensic and Intelligence Solution with Cloud Chinese Phone",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "National Forensic Sciences University",
+      "Ministry / State": "Gujarat",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "22-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹1,20,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/comprehensive-academic-lab-for-mobile-forensic-and-intelligence-855475/",
+      "Brief Scope": "Mobile forensic academic lab with cloud; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Custom Bid for Services - VAPT third party audit of computer assets",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Hindustan Aeronautics Limited (HAL), Bengaluru",
+      "Ministry / State": "Ministry of Defence / Karnataka",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "HAL Portal",
+      "Source URL": "https://www.tracktender.com/tender/custom-bid-for-services-vapt-third-party-audit-of-computer-assets-836719/",
+      "Brief Scope": "Third-party VAPT audit of HAL computer assets, Bengaluru; via mirror (mirror lists GeM as portal) - verify on portal by buyer/title, bid no hidden on mirror."
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "AI Software / Antivirus Software, Qty: 1",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Department of Defence, New Delhi",
+      "Ministry / State": "Ministry of Defence / Delhi",
+      "Published Date": "24-Dec-2026",
+      "Bid Closing Date": "02-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "Defence eProc",
+      "Source URL": "https://www.tendersontime.com/india/details/ai-software-antivirus-software-qty-1-9351683/",
+      "Brief Scope": "AI/antivirus software procurement, Department of Defence, New Delhi; via mirror - verify on portal by buyer/title, document ref hidden on mirror (TOT ref 154474115)."
+    },
+    {
+      "Category": "Cybersecurity - VAPT & SOC",
+      "Tender Title": "Request for Quotation for Market Assessment and Rate Discovery for Comprehensive Cyber Security Information Security Audit DPDP Compliance CERT-In STQC and Regulatory Compliance Services for PCMC",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Information and Technology Dept, Pimpri Chinchwad Municipal Corporation",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "07-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://wootenders.com/tender/wt-rxbnnm/request-quotation-market-assessment-rate-discovery-comprehensive-cyber",
+      "Brief Scope": "RFQ for market assessment/rate discovery for comprehensive cyber security and information security audit, DPDP, CERT-In, STQC and regulatory compliance services for PCMC. via mirror; verify on MahaTenders by title/buyer (official bid ID hidden behind mirror login)."
     }
   ],
   "Health IT & Education IT": [
@@ -7943,6 +8223,20 @@
       "Source Portal": "MahaTenders",
       "Source URL": "https://tenderimpulse.co.in/tenders/e-83-26-27-e-digital-library-with-turnkey-17737579",
       "Brief Scope": "Turnkey e-digital library (library management system / educational software package CPV) for DMER Mumbai, 180-day completion. via mirror; verify on MahaTenders by Tender ID. Note: one mirror lists published 31-Dec-2026, two others 29-Dec-2026."
+    },
+    {
+      "Category": "Health IT & Education IT",
+      "Tender Title": "Providing Smart Classroom (AR/VR Lab) in the Existing Classroom at Corporation Middle School, Mettur, Ward No.100, South Zone",
+      "Tender ID / Bid No": "2026_MAWS_746734_9",
+      "Organisation / Buyer": "Municipal Administration and Water Supply Department (MAWS), Govt of Tamil Nadu",
+      "Ministry / State": "Tamil Nadu",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "18-Jan-2027",
+      "Estimated Value": "₹85,50,000",
+      "EMD": "Not stated",
+      "Source Portal": "TNTenders",
+      "Source URL": "https://tenderimpulse.co.in/tenders/providing-smart-classroom-ar-vr-lab-in-the-existing-classroom-at-corporation-mid-17738085",
+      "Brief Scope": "Smart classroom (AR/VR lab) in existing classroom at Corporation Middle School, Mettur, Ward No.100, South Zone; ref E113/2026 AR VR. via mirror; verify on TNTenders by Tender ID."
     }
   ],
   "GIS & Geospatial": [
@@ -8239,6 +8533,20 @@
       "Source Portal": "GeM",
       "Source URL": "https://bauwin.app/tenders/gis-related-survey-services-sq-kilometer-topographical-survey-using-2026-12-31-ded3b1da-5b0e-4dac-8bbf-579046a72aba",
       "Brief Scope": "GIS survey services, topographical survey using aerial LiDAR, 31-day completion; via mirror - verify on GeM by Bid No."
+    },
+    {
+      "Category": "GIS & Geospatial",
+      "Tender Title": "Comprehensive Street Vendor Survey, GIS Mapping, Data Digitization and Integrated Software Management System for Mysuru City Corporation",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Directorate of Municipal Administration | DMA City Corporation Mysuru",
+      "Ministry / State": "Karnataka",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "08-Jan-2027",
+      "Estimated Value": "₹21,19,000",
+      "EMD": "Not stated",
+      "Source Portal": "KPPP",
+      "Source URL": "https://www.tracktender.com/tender/comprehensive-street-vendor-survey-gis-mapping-data-digitization-and-851239/",
+      "Brief Scope": "Street vendor survey, GIS mapping, data digitization and integrated software management system for Mysuru City Corporation; mirror listed 31-Dec-2026 (portal Tender ID hidden behind mirror login). via mirror; verify on KPPP by title/buyer."
     }
   ],
   "ERP & Software Licensing": [
@@ -8899,6 +9207,104 @@
       "Source Portal": "GeM",
       "Source URL": "https://tracktender.com/tender/customized-amc-cmc-for-pre-owned-products-software-medea-837200/",
       "Brief Scope": "Comprehensive maintenance contract for MedeA software; bid no hidden on mirror, listed 31-Dec-2026 - verify on GeM by buyer/title."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Design Software (Q2)",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Gujarat Metro Rail Corporation Limited",
+      "Ministry / State": "Gujarat",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/design-software-q2-854821/",
+      "Brief Scope": "Design software procurement; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "ALDEC ALINT PRO FPGA simulation tool",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Bharat Electronics Limited (BEL)",
+      "Ministry / State": "Karnataka",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/aldec-alint-pro-fpga-simulation-tool-854684/",
+      "Brief Scope": "FPGA simulation tool software, Bangalore; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "SOLIDWORKS EDU Edition Network Package, 3DEXPERIENCE Platform for Education Large Pack, SOLIDWORKS Desktop Research Package Standalone, Training and Certifications",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Knowledge Consortium Of Gujarat (KCG)",
+      "Ministry / State": "Gujarat",
+      "Published Date": "01-Jan-2027",
+      "Bid Closing Date": "16-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "₹36,00,000",
+      "Source Portal": "GeM",
+      "Source URL": "https://www.tracktender.com/tender/solidworks-edu-edition-network-package-3dexperience-platform-for-855162/",
+      "Brief Scope": "SOLIDWORKS education licences with training/certifications semesters, Ahmedabad; bid no hidden on mirror, listed 1 Jan 2027 - via mirror - verify on portal by Bid No"
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Corporate Actions Automation Solution for OIM, UNJSPF",
+      "Tender ID / Bid No": "EOIUNPD24999",
+      "Organisation / Buyer": "Office of Investment Management (OIM), United Nations Joint Staff Pension Fund (UNJSPF)",
+      "Ministry / State": "Multiple destinations",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "15-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "UNGM",
+      "Source URL": "https://www.ungm.org/Public/Notice/326854",
+      "Brief Scope": "Request for EOI for a Corporate Actions Automation Solution for end-to-end processing of mandatory, mandatory-with-choice and voluntary corporate action events across equity, fixed income and money market holdings; centralise event data, notifications, elections, entitlement projection, reconciliation and booking, integrated with global custodian and Bloomberg AIM (IBOR/ABOR/OMS), with reporting/data extraction/audit capabilities. Technology solution used directly by OIM (not outsourced processing); intended contract 5 years (3+1+1); detailed scope in upcoming RFP. Deadline 15-Jan-2027 23:59 GMT-4. Via mirror (UNGM)."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Supply of Kelton FLOCALC Software License for One (01) User, along with license activation, installation support, demonstration/training and technical support for ONGC Jorhat Asset, with the validity of license for the period of 3 years",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Oil and Natural Gas Corporation Limited (ONGC), Jorhat Asset",
+      "Ministry / State": "Ministry of Petroleum and Natural Gas / Assam",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "20-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "ONGC Portal",
+      "Source URL": "https://www.tracktender.com/tender/supply-of-kelton-flocalc-software-license-for-one-01-user-along-with-837469/",
+      "Brief Scope": "Kelton FLOCALC software licence (1 user, 3 years) with activation, installation, training and support for ONGC Jorhat; via mirror (mirror lists CPPP as portal) - verify on portal by buyer/title, bid no hidden on mirror."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Request for Quotation (RFQ) for Market Rate Discovery for Design, Development, Implementation, Operation and Maintenance of an Integrated ERP Solution for Divyang Bhavan, Pimpri Chinchwad Municipal Corporation",
+      "Tender ID / Bid No": "Not stated",
+      "Organisation / Buyer": "Information and Technology Dept, Pimpri Chinchwad Municipal Corporation",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "31-Dec-2026",
+      "Bid Closing Date": "07-Jan-2027",
+      "Estimated Value": "Not stated",
+      "EMD": "Not stated",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://wootenders.com/tender/wt-rbbsqb/request-quotation-rfq-market-rate-discovery-design-development",
+      "Brief Scope": "RFQ for market rate discovery for design, development, implementation, operation and maintenance of an integrated ERP solution for Divyang Bhavan, PCMC. via mirror; verify on MahaTenders by title/buyer (official bid ID hidden behind mirror login)."
+    },
+    {
+      "Category": "ERP & Software Licensing",
+      "Tender Title": "Budget Making and Management Software",
+      "Tender ID / Bid No": "2026_CTDN_1371188_1",
+      "Organisation / Buyer": "Commissioner of Tribal Development, Nashik",
+      "Ministry / State": "Maharashtra",
+      "Published Date": "28-Dec-2026",
+      "Bid Closing Date": "11-Jan-2027",
+      "Estimated Value": "₹34,00,000",
+      "EMD": "Not stated",
+      "Source Portal": "MahaTenders",
+      "Source URL": "https://tenderimpulse.com/government-tenders/india/budget-making-and-management-software-17573013",
+      "Brief Scope": "Budget making and management (financial/accounting) software for Commissioner of Tribal Development, Nashik. via mirror; verify on MahaTenders by Tender ID. Note: one mirror lists published 25-Dec-2026."
     }
   ]
 }
